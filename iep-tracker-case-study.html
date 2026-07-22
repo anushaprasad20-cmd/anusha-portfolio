@@ -22,6 +22,7 @@
   .site-nav a:hover{color:#0a0a0a}
   @keyframes lbIn{from{opacity:0}to{opacity:1}}
 </style>
+<link rel="stylesheet" href="responsive.css">
 <script src="./image-slot.js"></script>
 </helmet>
 
@@ -29,19 +30,19 @@
 
   <!-- NAV -->
   <div style="position:sticky;top:0;z-index:50;background:rgba(238,238,238,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #dddddd">
-    <div style="max-width:1120px;margin:0 auto;padding:14px 40px;display:flex;align-items:center;justify-content:space-between">
+    <div class="site-header-inner" style="max-width:1120px;margin:0 auto;padding:14px 40px;display:flex;align-items:center;justify-content:space-between">
       <div style="display:flex;align-items:center;gap:14px">
-        <a href="index.html" aria-label="Home" style="display:block;width:40px;height:40px;border-radius:50%;overflow:hidden;flex:none"><img src="uploads/logo_icon.png" alt="Anusha Prasad" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+        <a href="index.html" aria-label="Home" class="rz-logo-sm" style="display:block;width:40px;height:40px;border-radius:50%;overflow:hidden;flex:none"><img src="uploads/logo_icon.png" alt="Anusha Prasad" style="width:100%;height:100%;object-fit:cover;display:block"></a>
         <div style="display:flex;flex-direction:column;gap:3px;line-height:1">
           <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;color:#0a0a0a;letter-spacing:-.01em">Anusha Prasad</span>
-          <span style="font-family: Archivo; font-size: 12px; letter-spacing: .18em; color: #0067C6; text-transform: uppercase; font-weight: 700">UX Designer &amp; Researcher</span>
+          <span class="site-brand-sub" style="font-family: Archivo; font-size: 12px; letter-spacing: .18em; color: #0067C6; text-transform: uppercase; font-weight: 700">UX Designer &amp; Researcher</span>
         </div>
       </div>
       <div class="site-nav" style="display:flex;gap:26px;align-items:center">
         <a href="index.html">Projects</a>
         <a href="about.html">About</a>
         <a href="#contact">Contact</a>
-        <a href="https://decoy-found-18039761.figma.site/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; color: #FFFFFFEB; font-family: Archivo; font-size: 14px; letter-spacing: .04em; padding: 9px 16px; border-radius: 100px; transition: background .25s,gap .25s; background-color: #0067C6" style-hover="background:var(--accent-d);gap:13px">View the Figma prototype <span style="font-size:14px">↗</span></a>
+        <a href="https://decoy-found-18039761.figma.site/" target="_blank" rel="noopener" class="site-cta-pill" style="display: inline-flex; align-items: center; gap: 8px; color: #FFFFFFEB; font-family: Archivo; font-size: 14px; letter-spacing: .04em; padding: 9px 16px; border-radius: 100px; transition: background .25s,gap .25s; background-color: #0067C6" style-hover="background:var(--accent-d);gap:13px">View the Figma prototype <span style="font-size:14px">↗</span></a>
       </div>
     </div>
   </div>
@@ -50,10 +51,10 @@
   <div style="background:#0a0a0a;color:#fff">
     <div style="max-width:1120px;margin:0 auto;padding:84px 40px 70px">
       <div style="font-family: Archivo; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #1668B3; font-weight: 700">Project 02 &nbsp;·&nbsp; AI Product · Trust &amp; Safety UX</div>
-      <h1 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:82px;line-height:.98;letter-spacing:-.035em;margin:22px 0 0">IEP Tracker</h1>
+      <h1 class="rz-h1-xl" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:82px;line-height:.98;letter-spacing:-.035em;margin:22px 0 0">IEP Tracker</h1>
       <p style="font-family: 'Space Grotesk',sans-serif; font-weight: 500; font-style: italic; font-size: 27px; line-height: 1.32; color: #FFFFFF; margin: 24px 0 0; max-width: 24ch">Designing AI assistance for the one place it can't afford to be wrong.</p>
 
-      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);border-radius:16px;overflow:hidden;margin-top:52px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);border-radius:16px;overflow:hidden;margin-top:52px">
         <div style="background:#0a0a0a;padding:22px 24px">
           <div style="font-family: Archivo; font-size: 14px; letter-spacing: .16em; text-transform: uppercase; color: #1668B3; font-weight: 700">Role</div>
           <div style="font-size:15px;color:#fff;margin-top:9px;line-height:1.4">UX Researcher &amp;<br>Designer · team of 4</div>
@@ -79,13 +80,13 @@
 
     <!-- 01 OVERVIEW -->
     <section style="padding:84px 0 68px;border-bottom:1px solid #dddddd">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #0067C6; font-weight: 700">01</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Overview</div>
         </div>
         <div>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:20ch">200 administrative tasks. 45 minutes to do them in.</h2>
+          <h2 class="rz-h2-section" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:20ch">200 administrative tasks. 45 minutes to do them in.</h2>
           <p style="font-size:18px;line-height:1.68;color:#333;margin:26px 0 0;max-width:64ch">K-12 teachers especially those managing IEP students are buried in documentation that competes directly with the instructional time they're there to provide. The result isn't a training problem. It's a <b>structural</b> one: legally mandated paperwork has grown, and prep time hasn't.</p>
           <p style="font-size:18px;line-height:1.68;color:#333;margin:18px 0 0;max-width:64ch">This wasn't a request for "more efficient forms." The brief was to explore whether AI could <i>meaningfully</i> reduce that burden and to confront, directly, where AI assistance becomes a liability rather than a help.</p>
           <div style="display:flex;gap:14px;margin-top:34px;flex-wrap:wrap">
@@ -104,13 +105,13 @@
 
     <!-- 02 RESEARCH -->
     <section style="padding:76px 0 68px;border-bottom:1px solid #dddddd">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #0067C6; font-weight: 700">02</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Research</div>
         </div>
         <div>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:16ch">The Compliance Paradox.</h2>
+          <h2 class="rz-h2-section" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:16ch">The Compliance Paradox.</h2>
           <p style="font-size:18px;line-height:1.68;color:#333;margin:24px 0 0;max-width:64ch">Interviews with a special-education teacher, a paraprofessional, and a case manager conducted by teammates with direct access to educators in these roles supplemented with policy research on IDEA documentation requirements and teacher-workload studies. Four insights, framed as <b>tensions</b>:</p>
 
           <div style="display:flex;flex-direction:column;gap:12px;margin-top:32px">
@@ -143,16 +144,16 @@
 
     <!-- 03 DESIGN -->
     <section style="padding:76px 0 68px;border-bottom:1px solid #dddddd" id="prototype">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #0067C6; font-weight: 700">03</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Design</div>
         </div>
         <div>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:16ch">An assistant, not an author.</h2>
+          <h2 class="rz-h2-section" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:16ch">An assistant, not an author.</h2>
           <p style="font-size:18px;line-height:1.68;color:#333;margin:24px 0 0;max-width:64ch">Three core flows carried the product and one rule governed all of them: <b>every AI-generated element was designed to look visually distinct from human-authored content.</b> A deliberate trust signal, not a UI default.</p>
 
-          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:34px">
+          <div class="rz-collapse" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:34px">
             <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
               <button onClick="{{ openShot }}" data-src="uploads/iep_scr1.webp" style="display:block;width:100%;height:200px;padding:0;border:none;background:#f4f7fa;cursor:zoom-in"><img src="uploads/iep_scr1.webp" alt="IEP Tracker flow screen" style="width:100%;height:100%;object-fit:contain;display:block"></button>
               <div style="padding:20px 22px">
@@ -189,37 +190,37 @@
 
     <!-- 04 TESTING (CENTERPIECE) -->
     <section style="padding:76px 0 68px;border-bottom:1px solid #dddddd">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #0067C6; font-weight: 700">04</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Testing &amp; validation</div>
         </div>
         <div>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:18ch">Stress-testing trust, not just usability.</h2>
+          <h2 class="rz-h2-section" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:18ch">Stress-testing trust, not just usability.</h2>
           <p style="font-size:18px;line-height:1.68;color:#333;margin:24px 0 0;max-width:66ch">To explore how different stakeholders would react under realistic emotional and professional pressure, we combined <b>synthetic user testing</b> (AI-simulated personas for a teacher, a parent, and an administrator) with <b>one human usability session</b> and an <b>AI-assisted heuristic review</b>. This surfaced domain-specific risks legal, ethical, and emotional that a single round of standard usability testing likely wouldn't have caught.</p>
 
           <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;margin:38px 0 0">What broke</h3>
           <div style="display:flex;flex-direction:column;gap:12px;margin-top:18px">
-            <div style="background:#0a0a0a;color:#fff;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
+            <div class="rz-collapse" style="background:#0a0a0a;color:#fff;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
               <div style="font-family: Archivo; font-size: 16px; color: #0081F8; letter-spacing: .06em; font-weight: 700">TEACHER<br>PERSONA</div>
               <p style="margin:0;font-size:16px;line-height:1.58;color:rgba(255,255,255,.92)">Caught that automated goals ignored individual disability context flagging a hard-to-easy mismatch a generic test wouldn't surface.</p>
             </div>
-            <div style="background:#0a0a0a;color:#fff;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
+            <div class="rz-collapse" style="background:#0a0a0a;color:#fff;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
               <div style="font-family: Archivo; font-size: 16px; color: #0081F8; letter-spacing: .06em; font-weight: 700">PARENT<br>PERSONA</div>
               <p style="margin:0;font-size:16px;line-height:1.58;color:rgba(255,255,255,.92)">Surfaced a deep trust failure: AI "positive spin" summaries ("developing well") that contradicted the underlying data (50% progress).</p>
             </div>
-            <div style="background:#0a0a0a;color:#fff;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
+            <div class="rz-collapse" style="background:#0a0a0a;color:#fff;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
               <div style="font-family: Archivo; font-size: 16px; color: #0081F8; letter-spacing: .06em; font-weight: 700">ADMIN<br>PERSONA</div>
               <p style="margin:0;font-size:16px;line-height:1.58;color:rgba(255,255,255,.92)">Froze before clicking any AI-generation button because the interface never explained where sensitive FERPA data was going.</p>
             </div>
-            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
+            <div class="rz-collapse" style="background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
               <div style="font-family: Archivo; font-size: 16px; color: #0067C6; letter-spacing: .06em; font-weight: 700">HUMAN<br>SESSION</div>
               <p style="margin:0;font-size:16px;line-height:1.58;color:#2a2a2a">Confirmed the core finding: people are open to AI assistance but want a <b>human checkpoint</b> before anything becomes official.</p>
             </div>
           </div>
 
           <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;margin:40px 0 0">What we built in response</h3>
-          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:18px">
+          <div class="rz-collapse" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:18px">
             <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;padding:24px 26px">
               <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 34px; color: #0067C6; letter-spacing: -.03em">01</div>
               <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em;margin-top:10px">"Show Your Work" citations</div>
@@ -238,7 +239,7 @@
           </div>
 
           <!-- METRICS -->
-          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ddd;border:1px solid #ddd;border-radius:20px;overflow:hidden;margin-top:26px">
+          <div class="rz-collapse" style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ddd;border:1px solid #ddd;border-radius:20px;overflow:hidden;margin-top:26px">
             <div style="background:#eeeeee;padding:26px 28px">
               <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:44px;letter-spacing:-.03em;color:#0a0a0a">3</div>
               <div style="font-size:14px;color:#555;margin-top:4px;line-height:1.4">AI-specific risk categories identified</div>
@@ -258,16 +259,16 @@
 
     <!-- 05 REFLECTION -->
     <section style="padding:76px 0 84px">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #0067C6; font-weight: 700">05</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Reflection</div>
         </div>
         <div>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:22ch">AI is a brainstorming partner, not a witness.</h2>
+          <h2 class="rz-h2-section" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:22ch">AI is a brainstorming partner, not a witness.</h2>
           <p style="font-size:18px;line-height:1.68;color:#333;margin:24px 0 0;max-width:66ch">Synthetic testing surfaced professional and ethical risks a single human session didn't reach, but it also generated "low-hanging fruit" feedback and occasionally produced unrealistic, exaggerated personas. The conclusion: <b>AI accelerates ideation and reveals blind spots, but real educator testing remains essential before anything ships.</b></p>
 
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px">
+          <div class="rz-collapse" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px">
             <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;padding:26px 28px">
               <div style="font-family: Archivo; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: #0067C6; font-weight: 700">What synthetic testing did well</div>
               <p style="font-size:16px;line-height:1.62;color:#2a2a2a;margin:12px 0 0">Reached emotional and legal failure modes fast. The parent's trust break, the admin's FERPA freeze that a single usability session likely wouldn't have hit.</p>
@@ -284,7 +285,7 @@
 
   <!-- FOOTER TRANSITION -->
   <div style="background:#0a0a0a;color:#fff">
-    <div style="max-width:1120px;margin:0 auto;padding:56px 40px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px">
+    <div class="rz-collapse" style="max-width:1120px;margin:0 auto;padding:56px 40px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px">
       <a href="rethinking-cnn-case-study.html" style="display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;min-height:150px;transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s" style-hover="transform:translateY(-3px);border-color:var(--accent)">
         <span style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5)">Next case study</span>
         <div>
@@ -295,8 +296,8 @@
       <div style="border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;display:flex;flex-direction:column;justify-content:space-between">
         <span id="contact" aria-hidden="true" style="display:block;height:0;scroll-margin-top:100px"></span><span style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5)">Get in touch</span>
         <div style="margin-top:12px">
-          <copy-email email="aprasad8@depaul.edu" style="display:block;color:#fff;font-size:15px;padding:6px 0"></copy-email>
-          <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#fff;font-size:15px;padding:6px 0">LinkedIn ↗</a>
+          <copy-email email="aprasad8@depaul.edu" style="display:block;color:#fff;font-size:15px;padding:0"></copy-email>
+          <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#fff;font-size:15px;padding:13px 0">LinkedIn ↗</a>
         </div>
       </div>
     </div>

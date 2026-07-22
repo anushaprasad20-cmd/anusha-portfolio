@@ -42,9 +42,10 @@
     *{transition:none!important}
   }
 </style>
+<link rel="stylesheet" href="responsive.css">
 </helmet>
 
-<section id="1a" data-screen-label="Portfolio homepage" style="--accent:{{accent}};--accent-d:{{accentD}};--maroon:{{maroon}};--paper:#f4efe6;--r:{{radius}};font-family:'Archivo',system-ui,sans-serif;display:block;width:1360px;margin:40px auto;background:#ffffff;border-radius:30px;padding:34px 34px 40px;box-shadow:0 24px 60px -30px rgba(0,0,0,.28)">
+<section id="1a" class="ap-shell" data-screen-label="Portfolio homepage" style="--accent:{{accent}};--accent-d:{{accentD}};--maroon:{{maroon}};--paper:#f4efe6;--r:{{radius}};font-family:'Archivo',system-ui,sans-serif;display:block;width:1360px;margin:40px auto;background:#ffffff;border-radius:30px;padding:34px 34px 40px;box-shadow:0 24px 60px -30px rgba(0,0,0,.28)">
 
   <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:22px">
     <div style="display:flex;align-items:center;gap:14px">
@@ -55,7 +56,7 @@
       </div>
     </div>
     
-  </div><div style="display: grid; grid-template-columns: 1.5fr 1.5fr 1fr 1fr; grid-template-rows: min-content minmax(330px,auto) minmax(330px,auto) minmax(250px,auto); grid-template-areas: 'head head head head' 'cnn cnn iep nutri' 'cnn cnn bee about' 'creative creative contact about'; gap: 16px; border: 13px solid #0a0a0a; border-radius: 30px; padding: 16px; background-color: #6B241F">
+  </div><div class="ap-grid" style="display: grid; grid-template-columns: 1.5fr 1.5fr 1fr 1fr; grid-template-rows: min-content minmax(330px,auto) minmax(330px,auto) minmax(250px,auto); grid-template-areas: 'head head head head' 'cnn cnn iep nutri' 'cnn cnn bee about' 'creative creative contact resume'; gap: 16px; border: 13px solid #0a0a0a; border-radius: 30px; padding: 16px; background-color: #6B241F">
 
     <!-- HEAD LABEL -->
     <div style="grid-area: head; display: flex; align-items: center; justify-content: space-between; padding: 2px 4px; color: #F4EFE6">
@@ -74,7 +75,7 @@
         <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:38px;letter-spacing:-.03em;line-height:1">Rethinking CNN</span>
         <span style="font-family: 'JetBrains Mono',monospace; font-size: 14px; letter-spacing: .05em; color: #7a6f68; margin-top: 9px"><b style="color: #595959; font-family: Archivo"><span style="letter-spacing: 0.575px;">Information Architecture&nbsp;</span><span style="letter-spacing: 0.575px;">· </span>Interaction Design · Heuristic Evaluation</b><span style="letter-spacing: 0.575px;"></span></span>
         <span style="font-family: 'JetBrains Mono',monospace; font-size: 12px; letter-spacing: .02em; color: #A8434E; margin-top: 4px"><b style="font-size: 12.5px; font-family: Inter"><span style="font-weight: normal; font-size: 14px; font-family: Archivo; line-height: 2; color: #B51728">Heuristic Evaluation · Card Sorting · Tree Testing</span></b></span>
-        <span style="font-size: 16.5px; line-height: 1.6; color: #3a332f; max-width: 46ch; margin-top: 14px; font-family: Archivo; overflow: visible; width: 664px; height: 78px">Fixing information overload in digital news. Trading density for direction with a chronological timeline and topical micro-feeds.</span>
+        <span class="ap-hero-desc" style="font-size: 16.5px; line-height: 1.6; color: #3a332f; max-width: 46ch; margin-top: 14px; font-family: Archivo; overflow: visible; width: 664px; height: 78px">Fixing information overload in digital news. Trading density for direction with a chronological timeline and topical micro-feeds.</span>
         <span style="margin-top:auto;padding-top:22px;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:#A8434E"><b class="ap-cta" style="font-family: Archivo; font-size: 14px; color: #B51728; display: inline-flex; align-items: center; border: 1.5px solid #B51728; border-radius: var(--r); padding: 8px 18px; transition: background .2s,color .2s" style-hover="color:#F4EFE6;background:#B51728">READ FULL CASE STUDY →</b></span>
       </div>
     </button>
@@ -125,24 +126,13 @@
     </button>
 
     <!-- ABOUT -->
-    <div style="grid-area:about;display:flex;flex-direction:column;gap:16px"><div class="ap-rise" style="flex:1; background-color: var(--maroon); background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E&quot;); background-blend-mode: soft-light; border-radius: var(--r); padding: 20px 24px; display: flex; flex-direction: column; color: #fff; position: relative; overflow: hidden; animation: riseUp .55s cubic-bezier(.22,1,.36,1) both; animation-delay: .24s; align-self: auto">
-      
+    <div class="ap-rise" style="grid-area:about; background-color: var(--maroon); background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E&quot;); background-blend-mode: soft-light; border-radius: var(--r); padding: 20px 24px; display: flex; flex-direction: column; color: #fff; position: relative; overflow: hidden; animation: riseUp .55s cubic-bezier(.22,1,.36,1) both; animation-delay: .24s; align-self: auto">
+
       <span style="font-family: Archivo; font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: #F4EFE6">About</span>
       <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 24px; line-height: 1.02; letter-spacing: -.02em; margin-top: 8px; color: #F4EFE6">Hi, I'm Anusha</div>
-      
+
       <p style="font-size: 14.5px; line-height: 1.45; color: #F4EFE6; margin: 8px 0 0; max-width: 34ch; font-family: Archivo"><b style="color: #F4EFE6">UX Designer &amp; Researcher<br></b>MS HCI, DePaul U<br><br>I like to build interfaces that feel like a clear, respectful conversation between the user and the device.<br><br>Outside Figma and Claude, I like to walk, people watch, spot birds, watch mystery thrillers, sketch and crochet.&nbsp;<br></p><a href="about.html" class="ap-cta" style="margin-top: auto; padding-top: 10px; display: inline-flex; align-items: center; gap: 7px; text-decoration: none; font-family: Archivo; font-size: 12.5px; letter-spacing: .04em; color: #F4EFE6; align-self: flex-start; border: 1.5px solid rgba(255,255,255,.8); border-radius: var(--r); padding: 7px 16px; transition: gap .25s,background .2s,color .2s,border-color .2s; background-color: #722B26; border-color: #F4EFE6CC; height: 39px" style-hover="gap:11px;color:#F4EFE6;background:#6B241E;border-color:#F4EFE6"><b style="font-family: Archivo; font-size: 14px; color: #F4EFE6">MORE HERE</b><span><b style="font-size: 14px">→</b></span></a>
       </div>
-      <a href="https://drive.google.com/file/d/1pCGSOcK_WixaAsxsnxSUG0tcQRmeFyM7/view?usp=sharing" target="_blank" rel="noopener" class="ap-rise" style="flex: none; border-radius: var(--r); padding: 16px 22px; display: flex; flex-direction: column; text-decoration: none; color: #F4EFE6; position: relative; overflow: hidden; animation: riseUp .55s cubic-bezier(.22,1,.36,1) both; animation-delay: .42s; transition: transform .3s cubic-bezier(.22,1,.36,1); background-color: #F4EFE6" style-hover="transform:translateY(-3px)">
-        <div style="display:flex;align-items:center;justify-content:space-between">
-          <span style="font-family: Archivo; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: #6B241E">RESUME</span>
-          <span style="font-size: 18px; opacity: .7; color: #6B241E">↗</span>
-        </div>
-        <div style="margin-top:10px;display:flex;align-items:flex-end;justify-content:space-between;gap:14px">
-          <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -.02em; line-height: 1.05; color: #6B241E">Download</div>
-          <span style="font-family: Archivo; font-size: 12px; letter-spacing: .05em; color: #6B241E">PDF</span>
-        </div>
-      </a>
-    </div>
 
     <!-- CREATIVE LAB (merged) -->
     <div class="ap-rise" style="grid-area:creative;background-color:var(--maroon);background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E&quot;);background-blend-mode:soft-light;border-radius:var(--r);padding:20px 24px;display:flex;flex-direction:column;color:#fff;position:relative;overflow:hidden;animation:riseUp .55s cubic-bezier(.22,1,.36,1) both;animation-delay:.30s">
@@ -178,14 +168,23 @@
     <div class="ap-rise" style="grid-area:contact;background-color:var(--maroon);background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E&quot;);background-blend-mode:soft-light;border-radius:var(--r);padding:20px 24px;display:flex;flex-direction:column;color:#fff;overflow:hidden;animation:riseUp .55s cubic-bezier(.22,1,.36,1) both;animation-delay:.36s">
       <span style="font-family: Archivo; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #F4EFE6">Contact</span>
       <div style="margin-top:10px;display:flex;flex-direction:column">
-        <button type="button" onClick="{{ copyEmail }}" aria-label="Copy email address" style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,.18);color:#fff;padding:11px 0;font-size:14.5px;font-family:inherit;cursor:pointer;transition:padding .25s ease" style-hover="padding-left:6px"><span style="color: #F4EFE6">aprasad8@depaul.edu</span><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;opacity:.6;color:#F4EFE6;flex:none;transition:opacity .2s" style-hover="opacity:1"><sc-if value="{{ notCopied }}" hint-placeholder-val="{{ true }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg></sc-if><sc-if value="{{ copied }}" hint-placeholder-val="{{ false }}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></sc-if></span></button>
-        <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:#fff;padding:11px 0;font-size:14.5px;transition:padding .25s ease" style-hover="padding-left:6px"><span style="color: #F4EFE6">LinkedIn</span><span style="opacity: .6; color: #F4EFE6">↗</span></a>
+        <button type="button" class="rz-row-btn" onClick="{{ copyEmail }}" aria-label="Copy email address" style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,.18);color:#fff;padding:11px 0;font-size:14.5px;font-family:inherit;cursor:pointer;transition:padding .25s ease" style-hover="padding-left:6px"><span style="color: #F4EFE6">aprasad8@depaul.edu</span><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;opacity:{{ copyIconOpacity }};color:#F4EFE6;flex:none;transition:opacity .2s" style-hover="opacity:1"><sc-if value="{{ notCopied }}" hint-placeholder-val="{{ true }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg></sc-if><sc-if value="{{ copied }}" hint-placeholder-val="{{ false }}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></sc-if></span></button>
+        <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" class="rz-row-btn" style="display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:#fff;padding:11px 0;font-size:14.5px;transition:padding .25s ease" style-hover="padding-left:6px"><span style="color: #F4EFE6">LinkedIn</span><span style="opacity: .6; color: #F4EFE6">↗</span></a>
       </div>
       <span style="margin-top: auto; padding-top: 16px; font-family: Archivo; font-size: 14px; letter-spacing: .08em; color: #F4EFE6; font-weight: 700">Chicago, IL</span>
     </div>
 
     <!-- RESUME -->
-    
+    <a href="https://drive.google.com/file/d/1pCGSOcK_WixaAsxsnxSUG0tcQRmeFyM7/view?usp=sharing" target="_blank" rel="noopener" class="ap-rise" style="grid-area:resume; border-radius: var(--r); padding: 16px 22px; display: flex; flex-direction: column; text-decoration: none; color: #F4EFE6; position: relative; overflow: hidden; animation: riseUp .55s cubic-bezier(.22,1,.36,1) both; animation-delay: .42s; transition: transform .3s cubic-bezier(.22,1,.36,1); background-color: #F4EFE6" style-hover="transform:translateY(-3px)">
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <span style="font-family: Archivo; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: #6B241E">RESUME</span>
+        <span style="font-size: 18px; opacity: .7; color: #6B241E">↗</span>
+      </div>
+      <div style="margin-top:10px;display:flex;align-items:flex-end;justify-content:space-between;gap:14px">
+        <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -.02em; line-height: 1.05; color: #6B241E">Download</div>
+        <span style="font-family: Archivo; font-size: 12px; letter-spacing: .05em; color: #6B241E">PDF</span>
+      </div>
+    </a>
 
   </div>
 
@@ -194,15 +193,15 @@
 
 <sc-if value="{{ isOpen }}" hint-placeholder-val="{{ false }}">
   <div onClick="{{ close }}" style="--accent:{{accent}};--accent-d:{{accentD}};position:fixed;inset:0;z-index:9999;background:rgba(14,11,11,.5);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;justify-content:flex-end;animation:fadeIn .22s ease;font-family:'Archivo',system-ui,sans-serif">
-    <div onClick="{{ stop }}" style="position:relative;width:min(640px,100%);height:100%;background:#fff;display:flex;flex-direction:column;box-shadow:-30px 0 80px -30px rgba(0,0,0,.5);opacity:{{drawerOpacity}};transition:opacity .32s ease;will-change:opacity">
+    <div onClick="{{ stop }}" class="ap-drawer" style="position:relative;width:min(640px,100%);height:100%;background:#fff;display:flex;flex-direction:column;box-shadow:-30px 0 80px -30px rgba(0,0,0,.5);opacity:{{drawerOpacity}};transition:opacity .32s ease;will-change:opacity">
 
-      <div style="flex: none; color: #fff; padding: 40px 48px 34px; position: relative; background-color: {{ active.headerBg }}">
-        <button onClick="{{ close }}" aria-label="Close" style="position: absolute; top: 26px; right: 26px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.28); background: transparent; cursor: pointer; font-size: 20px; line-height: 1; color: {{ accentT }}; display: flex; align-items: center; justify-content: center; transition: background .2s,color .2s; border-color: {{ active.accent }}" style-hover="background:#fff;color:#0a0a0a">×</button>
+      <div class="ap-drawer-head" style="flex: none; color: #fff; padding: 40px 48px 34px; position: relative; background-color: {{ active.headerBg }}">
+        <button onClick="{{ close }}" aria-label="Close" class="ap-drawer-close" style="position: absolute; top: 26px; right: 26px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.28); background: transparent; cursor: pointer; font-size: 20px; line-height: 1; color: {{ accentT }}; display: flex; align-items: center; justify-content: center; transition: background .2s,color .2s; border-color: {{ active.accent }}" style-hover="background:#fff;color:#0a0a0a">×</button>
         <div style="font-family: Archivo; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #000000">{{ active.tag }}</div>
-        <h2 style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 40px; letter-spacing: -.03em; margin: 14px 0 0; line-height: 1.02; color: #000000">{{ active.name }}</h2>
+        <h2 class="ap-drawer-title" style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 40px; letter-spacing: -.03em; margin: 14px 0 0; line-height: 1.02; color: #000000">{{ active.name }}</h2>
       </div>
 
-      <div style="flex: 1; overflow-y: auto; padding: 38px 48px 40px">
+      <div class="ap-drawer-body" style="flex: 1; overflow-y: auto; padding: 38px 48px 40px">
         <div style="width: 72px; height: 4px; border-radius: 100px; background-color: #6B241F"></div>
 
         <div style="margin-top:30px">
@@ -238,7 +237,7 @@
         </div>
       </div>
 
-      <div style="flex:none;border-top:1px solid #ececec;padding:18px 48px;display:flex;justify-content:flex-end;background:#fafafa">
+      <div class="ap-drawer-foot" style="flex:none;border-top:1px solid #ececec;padding:18px 48px;display:flex;justify-content:flex-end;background:#fafafa">
         <a href="{{ active.url }}" style="display: inline-flex; align-items: center; gap: 10px; color: #ffffff; text-decoration: none; font-family: Archivo; font-size: 16px; letter-spacing: .04em; padding: 14px 22px; border-radius: 100px; transition: background .25s,gap .25s; background-color: #6B241F" style-hover="background:var(--accent-d);gap:16px">View the full case study <span style="font-size:15px">→</span></a>
       </div>
     </div>
@@ -355,6 +354,7 @@ class Component extends DCLogic {
       stop: (e) => e.stopPropagation(),
       copied: this.state.copied,
       notCopied: !this.state.copied,
+      copyIconOpacity: this.state.copied ? 1 : 0.6,
       copyEmail: () => this.copyEmail()
     };
   }

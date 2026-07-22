@@ -7,7 +7,7 @@
       if(this._built) return; this._built=true;
       const email=this.getAttribute('email')||this.textContent.trim();
       const root=this.attachShadow({mode:'open'});
-      root.innerHTML='<button type="button" aria-label="Copy email address" part="btn" style="display:inline-flex;align-items:center;gap:8px;background:transparent;border:none;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-align:left;line-height:inherit"><span>'+email+'</span><span class="ce-ic" aria-hidden="true" style="display:inline-flex;align-items:center;opacity:.55;transition:opacity .2s;flex:none">'+COPY+'</span></button>';
+      root.innerHTML='<button type="button" aria-label="Copy email address" part="btn" style="display:inline-flex;align-items:center;gap:8px;background:transparent;border:none;padding:13px 0;margin:0;font:inherit;color:inherit;cursor:pointer;text-align:left;line-height:inherit"><span>'+email+'</span><span class="ce-ic" aria-hidden="true" style="display:inline-flex;align-items:center;opacity:.55;transition:opacity .2s;flex:none">'+COPY+'</span></button>';
       const btn=root.querySelector('button');
       const ic=root.querySelector('.ce-ic');
       btn.addEventListener('mouseenter',()=>{if(!this._copied)ic.style.opacity='.9';});

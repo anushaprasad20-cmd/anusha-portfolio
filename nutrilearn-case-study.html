@@ -22,6 +22,7 @@
   .site-nav a:hover{color:#0a0a0a}
   @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 </style>
+<link rel="stylesheet" href="responsive.css">
 <script src="./image-slot.js"></script>
 </helmet>
 
@@ -29,19 +30,19 @@
 
   <!-- NAV -->
   <div style="position:sticky;top:0;z-index:50;background:rgba(238,238,238,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #dddddd">
-    <div style="max-width:1120px;margin:0 auto;padding:14px 40px;display:flex;align-items:center;justify-content:space-between">
+    <div class="site-header-inner" style="max-width:1120px;margin:0 auto;padding:14px 40px;display:flex;align-items:center;justify-content:space-between">
       <div style="display:flex;align-items:center;gap:14px">
-        <a href="index.html" aria-label="Home" style="display:block;width:40px;height:40px;border-radius:50%;overflow:hidden;flex:none"><img src="uploads/logo_icon.png" alt="Anusha Prasad" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+        <a href="index.html" aria-label="Home" class="rz-logo-sm" style="display:block;width:40px;height:40px;border-radius:50%;overflow:hidden;flex:none"><img src="uploads/logo_icon.png" alt="Anusha Prasad" style="width:100%;height:100%;object-fit:cover;display:block"></a>
         <div style="display:flex;flex-direction:column;gap:3px;line-height:1">
           <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;color:#0a0a0a;letter-spacing:-.01em">Anusha Prasad</span>
-          <span style="font-family: Archivo; font-size: 12px; font-weight: 700; letter-spacing: .18em; color: #4D974B; text-transform: uppercase">UX Designer &amp; Researcher</span>
+          <span class="site-brand-sub" style="font-family: Archivo; font-size: 12px; font-weight: 700; letter-spacing: .18em; color: #4D974B; text-transform: uppercase">UX Designer &amp; Researcher</span>
         </div>
       </div>
       <div class="site-nav" style="display:flex;gap:26px;align-items:center">
         <a href="index.html">Projects</a>
         <a href="about.html">About</a>
         <a href="#contact">Contact</a>
-        <a href="https://anushaprasad20-cmd.github.io/nutrition-elearning/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; color: #FFFFFFEB; font-family: Archivo; font-size: 14px; letter-spacing: .04em; padding: 9px 16px; border-radius: 100px; transition: background .25s,gap .25s; background-color: #4E974B" style-hover="background:var(--accent-d);gap:13px">Try the live module <span style="font-size:14px">↗</span></a>
+        <a href="https://anushaprasad20-cmd.github.io/nutrition-elearning/" target="_blank" rel="noopener" class="site-cta-pill" style="display: inline-flex; align-items: center; gap: 8px; color: #FFFFFFEB; font-family: Archivo; font-size: 14px; letter-spacing: .04em; padding: 9px 16px; border-radius: 100px; transition: background .25s,gap .25s; background-color: #4E974B" style-hover="background:var(--accent-d);gap:13px">Try the live module <span style="font-size:14px">↗</span></a>
       </div>
     </div>
   </div>
@@ -50,10 +51,10 @@
   <div style="background:#0a0a0a;color:#fff">
     <div style="max-width:1120px;margin:0 auto;padding:84px 40px 70px">
       <div style="font-family: Archivo; font-size: 14px; letter-spacing: .2em; text-transform: uppercase; color: #4D974B; font-weight: 700">Project 01 &nbsp;·&nbsp; Instructional Design · Learning UX</div>
-      <h1 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:82px;line-height:.98;letter-spacing:-.035em;margin:22px 0 0">NutriLearn</h1>
+      <h1 class="rz-h1-xl" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:82px;line-height:.98;letter-spacing:-.035em;margin:22px 0 0">NutriLearn</h1>
       <p style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-style:italic;font-size:27px;line-height:1.32;color:rgba(255,255,255,.82);margin:24px 0 0;max-width:20ch">Teaching people to doubt the front of the box.</p>
 
-      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);border-radius:16px;overflow:hidden;margin-top:52px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);border-radius:16px;overflow:hidden;margin-top:52px">
         <div style="background:#0a0a0a;padding:22px 24px">
           <div style="font-family: Archivo; font-size: 14px; letter-spacing: .16em; text-transform: uppercase; color: #4D974B; font-weight: 700">Role</div>
           <div style="font-size:15px;color:#fff;margin-top:9px;line-height:1.4">Solo — ID, research,<br>UX, evaluation</div>
@@ -79,13 +80,13 @@
 
     <!-- 01 OVERVIEW -->
     <section style="padding:84px 0 68px;border-bottom:1px solid #dddddd">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 14px; letter-spacing: .16em; color: #4D974B; font-weight: 700">01</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Overview</div>
         </div>
         <div>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:20ch">Everyone reads the box. Almost no one reads the label.</h2>
+          <h2 class="rz-h2-section" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:20ch">Everyone reads the box. Almost no one reads the label.</h2>
           <p style="font-size:18px;line-height:1.68;color:#333;margin:26px 0 0;max-width:64ch">Most adults meet a Nutrition Facts label every week and have never actually learnt to read one. They know roughly what calories are. They don't know what <b>35% DV</b> means, whether <i>"low fat"</i> is a regulated claim or a marketing one, or how to tell if a box that says <i>"wholesome"</i> actually backs that up with its data.</p>
           <p style="font-size:18px;line-height:1.68;color:#333;margin:18px 0 0;max-width:64ch">NutriLearn is a self-paced, browser-based module that moves a learner from recognizing label parts to critically evaluating whether a product's claims hold up in under 15 minutes, no login and no instructor.</p>
           <div style="display:flex;gap:14px;margin-top:34px;flex-wrap:wrap">
@@ -104,32 +105,32 @@
 
     <!-- 02 OBJECTIVES -->
     <section style="padding:76px 0 68px;border-bottom:1px solid #dddddd">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 14px; letter-spacing: .16em; color: #4D974B; font-weight: 700">02</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Defining the objectives</div>
         </div>
         <div>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:20ch">Designing backwards from Bloom's.</h2>
+          <h2 class="rz-h2-section" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:20ch">Designing backwards from Bloom's.</h2>
           <p style="font-size:18px;line-height:1.68;color:#333;margin:24px 0 0;max-width:64ch">Before a single screen, the four learning objectives were mapped to Bloom's Revised Taxonomy; cognitive process <i>and</i> knowledge dimension, so the module wasn't just teaching facts.</p>
 
           <div style="display:flex;flex-direction:column;gap:12px;margin-top:34px">
-            <div style="display:grid;grid-template-columns:64px 1fr 190px;align-items:center;gap:20px;background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:20px 24px">
+            <div class="rz-collapse" style="display:grid;grid-template-columns:64px 1fr 190px;align-items:center;gap:20px;background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:20px 24px">
               <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;color:var(--accent)">LO1</div>
               <div style="font-size:16.5px;color:#1a1a1a;line-height:1.45"><b>Identify</b> the components of a Nutrition Facts label.</div>
               <div style="font-family: Archivo; font-size: 16px; color: #000000; text-align: right">Remembering / Factual</div>
             </div>
-            <div style="display:grid;grid-template-columns:64px 1fr 190px;align-items:center;gap:20px;background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:20px 24px">
+            <div class="rz-collapse" style="display:grid;grid-template-columns:64px 1fr 190px;align-items:center;gap:20px;background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:20px 24px">
               <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;color:var(--accent)">LO2</div>
               <div style="font-size:16.5px;color:#1a1a1a;line-height:1.45"><b>Explain</b> %DV and the 2,000-calorie reference.</div>
               <div style="font-family: Archivo; font-size: 16px; color: #000000; text-align: right">Understanding / Conceptual</div>
             </div>
-            <div style="display:grid;grid-template-columns:64px 1fr 190px;align-items:center;gap:20px;background:#0a0a0a;border:1px solid #0a0a0a;border-radius:16px;padding:20px 24px">
+            <div class="rz-collapse" style="display:grid;grid-template-columns:64px 1fr 190px;align-items:center;gap:20px;background:#0a0a0a;border:1px solid #0a0a0a;border-radius:16px;padding:20px 24px">
               <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 22px; color: #4D974B">LO3</div>
               <div style="font-size:16.5px;color:#fff;line-height:1.45"><b>Differentiate</b> FDA-regulated claims from marketing language.</div>
               <div style="font-family: Archivo; font-size: 16px; color: #FFFFFF; text-align: right">Analyzing / Conceptual</div>
             </div>
-            <div style="display:grid;grid-template-columns:64px 1fr 190px;align-items:center;gap:20px;background:#0a0a0a;border:1px solid #0a0a0a;border-radius:16px;padding:20px 24px">
+            <div class="rz-collapse" style="display:grid;grid-template-columns:64px 1fr 190px;align-items:center;gap:20px;background:#0a0a0a;border:1px solid #0a0a0a;border-radius:16px;padding:20px 24px">
               <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 22px; color: #4D974B">LO4</div>
               <div style="font-size:16.5px;color:#fff;line-height:1.45"><b>Critique</b> a product's health claims against its actual label data.</div>
               <div style="font-family: Archivo; font-size: 16px; color: #FFFFFF; text-align: right">Evaluating / Conceptual</div>
@@ -146,13 +147,13 @@
 
     <!-- 03 DESIGN -->
     <section style="padding:76px 0 68px;border-bottom:1px solid #dddddd">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #4D974B; font-weight: 700">03</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Design</div>
         </div>
         <div>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:22ch">Every concept gets an action, not a paragraph.</h2>
+          <h2 class="rz-h2-section" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:22ch">Every concept gets an action, not a paragraph.</h2>
 
           <!-- FLOW -->
           <div style="display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:34px;font-family:'JetBrains Mono',monospace;font-size:12px">
@@ -168,7 +169,7 @@
           </div>
 
           <!-- SEGMENT CARDS -->
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px">
+          <div class="rz-collapse" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px">
 
             <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
               <img src="uploads/nl_seg1.webp" alt="NutriLearn module screen" style="width:100%;height:200px;object-fit:cover;display:block">
@@ -236,13 +237,13 @@
 
     <!-- 04 EVALUATION -->
     <section style="padding:76px 0 68px;border-bottom:1px solid #dddddd">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #4D974B; font-weight: 700">04</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Evaluation</div>
         </div>
         <div>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:20ch">It taught skepticism, not just facts.</h2>
+          <h2 class="rz-h2-section" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:20ch">It taught skepticism, not just facts.</h2>
           <p style="font-size:18px;line-height:1.68;color:#333;margin:24px 0 0;max-width:64ch">A within-subject pre-test / post-test design. 9 learners took the same 8 multiple-choice questions before and after two per objective, no feedback shown on either test.</p>
 
           <!-- CHART -->
@@ -270,7 +271,7 @@
           <div style="background:#e7e3dd;border-radius:20px;padding:28px 32px;margin-top:20px">
             <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:21px;letter-spacing:-.02em">The interesting finding sat one level down.</div>
             <p style="font-size:16.5px;line-height:1.62;color:#333;margin:12px 0 18px;max-width:66ch">Broken out by objective, the gain was concentrated in <b>LO3 and LO4</b>&nbsp;the two hardest, highest-order objectives, the ones the module actually existed to teach while the simple recall objectives held flat or dipped.</p>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div class="rz-collapse" style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
               <div style="background:#fff;border-radius:14px;padding:16px 20px;display:flex;align-items:center;justify-content:space-between">
                 <span style="font-size:15px;color:#333"><b>LO1 · LO2</b> recall</span>
                 <span style="font-family: Archivo; font-size: 16px; color: #000000">flat / slight dip →</span>
@@ -284,7 +285,7 @@
 
           <!-- CAVEATS -->
           <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;margin:36px 0 0">What shaped the topline, named honestly</h3>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px">
+          <div class="rz-collapse" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px">
             <div style="background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:22px 24px">
               <div style="font-family: Archivo; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: #4D974B; font-weight: 700">Ceiling effect</div>
               <p style="font-size:15.5px;line-height:1.56;color:#333;margin:10px 0 0">2 of 9 participants scored a perfect 8/8 on the pre-test leaving no room to improve.</p>
@@ -300,14 +301,14 @@
 
     <!-- 05 REFLECTION -->
     <section style="padding:76px 0 68px;border-bottom:1px solid #dddddd">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 14px; letter-spacing: .16em; color: #4D974B; font-weight: 700">05</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Reflection</div>
         </div>
         <div>
-          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:26ch">The objective-level breakdown was the real lesson.</h2>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px">
+          <h2 class="rz-h2-section" style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:26ch">The objective-level breakdown was the real lesson.</h2>
+          <div class="rz-collapse" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px">
             <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;padding:26px 28px">
               <div style="font-family: Archivo; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: #4D974B; font-weight: 700">What I'd take forward</div>
               <p style="font-size:16px;line-height:1.62;color:#2a2a2a;margin:12px 0 0">Averaging across questions hides exactly the pattern you're trying to detect when objectives differ in difficulty. The per-objective breakdown told a sharper, truer story than the topline. I'd reach for it <i>first</i> in any future evaluation, not as a follow-up.</p>
@@ -323,8 +324,8 @@
 
     <!-- 06 NEXT STEPS -->
     <section style="padding:76px 0 84px">
-      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
-        <div style="position:sticky;top:96px">
+      <div class="rz-collapse" style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div class="rz-sticky-label" style="position:sticky;top:96px">
           <div style="font-family: Archivo; font-size: 14px; letter-spacing: .16em; color: #4D974B; font-weight: 700">06</div>
           <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Next steps</div>
         </div>
@@ -354,7 +355,7 @@
 
   <!-- FOOTER TRANSITION -->
   <div style="background:#0a0a0a;color:#fff">
-    <div style="max-width:1120px;margin:0 auto;padding:56px 40px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px">
+    <div class="rz-collapse" style="max-width:1120px;margin:0 auto;padding:56px 40px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px">
       <a href="iep-tracker-case-study.html" style="display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;min-height:150px;transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s" style-hover="transform:translateY(-3px);border-color:var(--accent)">
         <span style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5)">Next case study</span>
         <div>
@@ -365,8 +366,8 @@
       <div style="border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;display:flex;flex-direction:column;justify-content:space-between">
         <span id="contact" aria-hidden="true" style="display:block;height:0;scroll-margin-top:100px"></span><span style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5)">Get in touch</span>
         <div style="margin-top:12px">
-          <copy-email email="aprasad8@depaul.edu" style="display:block;color:#fff;font-size:15px;padding:6px 0"></copy-email>
-          <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#fff;font-size:15px;padding:6px 0">LinkedIn ↗</a>
+          <copy-email email="aprasad8@depaul.edu" style="display:block;color:#fff;font-size:15px;padding:0"></copy-email>
+          <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#fff;font-size:15px;padding:13px 0">LinkedIn ↗</a>
         </div>
       </div>
     </div>
