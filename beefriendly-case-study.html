@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<script src="./copy-email.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+  html{scroll-behavior:smooth}
+  *{box-sizing:border-box}
+  body{margin:0;background:#eeeeee;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit}
+  ::selection{background:#D9A441;color:#0a0a0a}
+  img{max-width:100%;display:block}
+  .bee-foil{position:relative;overflow:hidden;transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s}
+  .bee-foil::after{content:"";position:absolute;top:0;right:0;width:60px;height:60px;pointer-events:none;background:linear-gradient(135deg,transparent 50%,rgba(217,164,65,.4) 50%,rgba(217,164,65,.12) 63%,transparent 64%);opacity:0;transform:translate(6px,-6px);transition:opacity .3s ease,transform .3s ease}
+  .bee-foil:hover::after{opacity:1;transform:none}
+  .bee-foil:hover{transform:translateY(-3px);border-color:#D9A441!important}
+  .bee-nav a{text-decoration:none;color:#333;font-family:Archivo;font-size:14px;letter-spacing:.02em;transition:color .2s}
+  .bee-nav a:hover{color:#0a0a0a}
+</style>
+</helmet>
+
+<div style="font-family:'Archivo',system-ui,sans-serif;background:#eeeeee;color:#0a0a0a;min-height:100vh">
+
+  <!-- SITE HEADER -->
+  <div style="position:sticky;top:0;z-index:50;background:rgba(238,238,238,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #dddddd">
+  <div style="max-width:1120px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between">
+    <div style="display:flex;align-items:center;gap:14px">
+      <a href="index.html" aria-label="Home" style="display:block;width:44px;height:44px;border-radius:50%;overflow:hidden;flex:none"><img src="uploads/logo_icon.png" alt="Anusha Prasad" style="width:100%;height:100%;object-fit:cover"></a>
+      <div style="display:flex;flex-direction:column;gap:3px;line-height:1">
+        <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:16px;color:#0a0a0a;letter-spacing:-.01em">Anusha Prasad</span>
+        <span style="font-family: Archivo; font-size: 12px; font-weight: 700; letter-spacing: .18em; color: #8A6200; text-transform: uppercase">UX Designer &amp; Researcher</span>
+      </div>
+    </div>
+    <div class="bee-nav" style="display:flex;gap:28px;align-items:center">
+      <a href="index.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+  </div>
+
+  <!-- 01 HERO -->
+  <div style="max-width:1120px;margin:0 auto;padding:72px 32px 56px">
+    <span style="font-family: 'Archivo',sans-serif; font-weight: 700; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #8A6200">01 — BeeFriendly</span>
+    <h1 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(40px,6vw,68px);line-height:1.05;letter-spacing:-.03em;margin:20px 0 0;max-width:17ch">Turning good intentions into a <span style="font-style:italic">buzzing</span> neighborhood habit</h1>
+    <p style="font-size:19px;line-height:1.65;color:#333333;max-width:56ch;margin:26px 0 0">Urban ecology is easy to care about and hard to act on. BeeFriendly is a mobile app that makes pollinator-friendly gardening visible, local, and a little bit playful. A garden health score, daily tasks, an AI plant doctor, and a map of bee-friendly spots nearby.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:28px">
+      <span style="font-family: Archivo; font-size: 16px; color: #8A6200; border: 1px solid #D9A441; border-radius: 100px; padding: 7px 14px">Gamified Onboarding</span>
+      <span style="font-family: Archivo; font-size: 16px; color: #8A6200; border: 1px solid #D9A441; border-radius: 100px; padding: 7px 14px">Information Architecture</span>
+      <span style="font-family: Archivo; font-size: 16px; color: #8A6200; border: 1px solid #D9A441; border-radius: 100px; padding: 7px 14px">Design System</span>
+      <span style="font-family: Archivo; font-size: 16px; color: #8A6200; border: 1px solid #D9A441; border-radius: 100px; padding: 7px 14px">Prototyping</span>
+    </div>
+    <div class="bee-foil" style="border:1px solid #d5d5d5;border-radius:18px;overflow:hidden;margin-top:48px">
+      <img src="uploads/Beefriendly_app_thumbnail-6b62b132.png" alt="BeeFriendly — Garden Report, Home, and Plant Doctor screens" style="display:block;width:100%;height:auto">
+    </div>
+  </div>
+
+  <!-- 02 OVERVIEW -->
+  <div style="max-width:1120px;margin:0 auto;padding:64px 32px;display:grid;grid-template-columns:1fr 1.6fr;gap:56px;border-top:1px solid #dddddd">
+    <span style="font-family: 'Archivo',sans-serif; font-weight: 600; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #8A6200">02 — Overview</span>
+    <div>
+      <p style="font-size:18px;line-height:1.7;color:#2a2a2a;margin:0;max-width:58ch">Pollinator decline is a systems problem, but the controls sit in individual backyards. The design question: how do you turn a one-time burst of concern into a repeatable habit? BeeFriendly answers with a feedback loop, every plant logged, task completed, and pollinator spotted feeds a personal Garden Health score and a shared neighborhood map of collective impact.</p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px">
+        <div>
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #8A6200">Role</div>
+          <p style="font-size: 16px; margin: 8px 0 0; color: #2a2a2a">Product Designer</p>
+        </div>
+        <div>
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #8A6200">Scope</div>
+          <p style="font-size: 16px; margin: 8px 0 0; color: #2a2a2a">Mobile app, end to end hi-fi prototype</p>
+        </div>
+        <div>
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #8A6200">Methods</div>
+          <p style="font-size: 16px; margin: 8px 0 0; color: #2a2a2a">Personas, task flows, design system, usability validation</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 03 RESEARCH / PERSONAS -->
+  <div style="max-width:1120px;margin:0 auto;padding:64px 32px;border-top:1px solid #dddddd">
+    <span style="font-family: 'Archivo',sans-serif; font-weight: 600; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #8A6200">03 — Research</span>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;letter-spacing:-.02em;margin:16px 0 0;max-width:22ch">Two gardeners, one shared blocker: <span style="font-style:italic">"where do I even start?"</span></h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px">
+      <div style="border:1px solid #d5d5d5;border-radius:18px;padding:28px 30px">
+        <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; color: #8A6200">PERSONA 01</div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;margin-top:10px">The Backyard Beginner</div>
+        <p style="font-size: 16px; line-height: 1.6; color: #333333; margin: 12px 0 0">Wants to help the bees but doesn't know a daffodil from a dandelion. Needs plain-language guidance, small wins, and reassurance that imperfect effort still counts.</p>
+        <p style="font-size:14px;line-height:1.5;color:#777777;margin:14px 0 0;font-style:italic">Design answer: the Garden Report's encouraging tone ("Good start! You're creating a buzz") and bite-sized Daily Tasks.</p>
+      </div>
+      <div style="border:1px solid #d5d5d5;border-radius:18px;padding:28px 30px">
+        <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; color: #8A6200">PERSONA 02</div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em;margin-top:10px">The Committed Cultivator</div>
+        <p style="font-size: 16px; line-height: 1.6; color: #333333; margin: 12px 0 0">Already gardens seasonally and wants depth like bloom-season coverage, plant diagnostics, and proof their yard is making a measurable difference.</p>
+        <p style="font-size:14px;line-height:1.5;color:#777777;margin:14px 0 0;font-style:italic">Design answer: Seasonal Bloom Coverage tracking, the AI Plant Doctor with bee-safe remedies, and neighborhood leaderboards.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 DESIGN SYSTEM -->
+  <div style="max-width:1120px;margin:0 auto;padding:64px 32px;border-top:1px solid #dddddd">
+    <span style="font-family: 'Archivo',sans-serif; font-weight: 600; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #8A6200">04 — Design System</span>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;letter-spacing:-.02em;margin:16px 0 0">Forest &amp; Honey</h2>
+    <p style="font-size:17px;line-height:1.65;color:#333333;max-width:62ch;margin:20px 0 0">The product's visual language is deep forest greens grounded by warm honey accents, soft sage surfaces, and watercolor bee illustrations that keep the science approachable.</p>
+
+    <!-- palette swatches (product design system — content, not site chrome) -->
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:32px">
+      <div style="border:1px solid #d5d5d5;border-radius:14px;overflow:hidden">
+        <div style="height:84px;background:#2E4A2A"></div>
+        <div style="padding:12px 14px;background:#ffffff"><div style="font-family: Archivo; font-size: 14px; color: #0a0a0a">Forest</div><div style="font-family: Archivo; font-size: 10.5px; color: #5B5B5B; margin-top: 3px">#2E4A2A</div></div>
+      </div>
+      <div style="border:1px solid #d5d5d5;border-radius:14px;overflow:hidden">
+        <div style="height:84px;background:#F5A623"></div>
+        <div style="padding:12px 14px;background:#ffffff"><div style="font-family: Archivo; font-size: 14px; color: #0a0a0a">Honey</div><div style="font-family: Archivo; font-size: 10.5px; color: #5B5B5B; margin-top: 3px">#F5A623</div></div>
+      </div>
+      <div style="border:1px solid #d5d5d5;border-radius:14px;overflow:hidden">
+        <div style="height:84px;background:#DEE7D4"></div>
+        <div style="padding:12px 14px;background:#ffffff"><div style="font-family: Archivo; font-size: 14px; color: #0a0a0a">Sage</div><div style="font-family: Archivo; font-size: 10.5px; color: #5B5B5B; margin-top: 3px">#DEE7D4</div></div>
+      </div>
+      <div style="border:1px solid #d5d5d5;border-radius:14px;overflow:hidden">
+        <div style="height:84px;background:#E4EFC9"></div>
+        <div style="padding:12px 14px;background:#ffffff"><div style="font-family: Archivo; font-size: 14px; color: #0a0a0a">Meadow</div><div style="font-family: Archivo; font-size: 10.5px; color: #5B5B5B; margin-top: 3px">#E4EFC9</div></div>
+      </div>
+      <div style="border:1px solid #d5d5d5;border-radius:14px;overflow:hidden">
+        <div style="height:84px;background:#F7F4EC"></div>
+        <div style="padding:12px 14px;background:#ffffff"><div style="font-family: Archivo; font-size: 14px; color: #0a0a0a">Cream</div><div style="font-family: Archivo; font-size: 10.5px; color: #5B5B5B; margin-top: 3px">#F7F4EC</div></div>
+      </div>
+    </div>
+
+    <!-- typography + shape language -->
+    <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:20px;margin-top:20px">
+      <div style="border:1px solid #d5d5d5;border-radius:18px;padding:28px 30px;background:#F7F4EC;color:#2E4A2A">
+        <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; color: #2E4A2A; text-transform: uppercase">Typography — Poppins</div>
+        <div style="font-family:'Poppins',sans-serif;font-weight:700;font-size:32px;margin-top:16px">Garden Report</div>
+        <div style="font-family:'Poppins',sans-serif;font-weight:600;font-size:20px;margin-top:8px">Seasonal Bloom Coverage</div>
+        <div style="font-family:'Poppins',sans-serif;font-weight:400;font-size:15px;margin-top:8px;color:#4a5a44">Good progress! Your garden is becoming a bee haven.</div>
+        <div style="font-family:'Poppins',sans-serif;font-weight:500;font-size:12px;margin-top:8px;color: #697755; letter-spacing: .02em">CAPTION · TOP 20% IN CHICAGO</div>
+      </div>
+      <div style="border:1px solid #d5d5d5;border-radius:18px;padding:28px 30px;background:#DEE7D4;color:#2E4A2A">
+        <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; color: #2E4A2A; text-transform: uppercase">Shape Language</div>
+        <div style="display:flex;gap:12px;margin-top:18px;align-items:flex-end">
+          <div style="width:64px;height:64px;background:#fff;border-radius:16px;box-shadow:0 4px 10px rgba(46,74,42,.12)"></div>
+          <div style="width:96px;height:40px;background:#2E4A2A;border-radius:100px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Poppins',sans-serif;font-size:12px;font-weight:600">Pill CTA</div>
+          <div style="width:52px;height:52px;border-radius:50%;border:5px solid #F5A623;border-left-color:#e6e0d2"></div>
+        </div>
+        <p style="font-family:'Poppins',sans-serif;font-size:13px;line-height:1.5;margin:18px 0 0;color:#4a5a44">16px card radii, pill buttons, circular progress — soft geometry that mirrors the organic subject matter.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 05 KEY SCREENS -->
+  <div style="max-width:1120px;margin:0 auto;padding:64px 32px;border-top:1px solid #dddddd">
+    <span style="font-family: 'Archivo',sans-serif; font-weight: 600; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #8A6200">05 — Key Screens</span>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;letter-spacing:-.02em;margin:16px 0 0;max-width:22ch">From onboarding to plant doctor, the full loop</h2>
+    <p style="font-size:17px;line-height:1.65;color:#333333;max-width:62ch;margin:20px 0 0">Task creation with recurring schedules, a botanical catalog with bloom-season and sunlight data, location discovery for bee-friendly spots around Chicago, and an account hub that turns consistency into badges.</p>
+    <div class="bee-foil" style="border:1px solid #d5d5d5;border-radius:18px;overflow:hidden;margin-top:32px">
+      <img src="uploads/bee-screens-2.png" alt="BeeFriendly screen set — task creation, plant catalog, find locations, account, and home" style="display:block;width:100%;height:auto">
+    </div>
+  </div>
+
+  <!-- 06 VALIDATION -->
+  <div style="max-width:1120px;margin:0 auto;padding:64px 32px;border-top:1px solid #dddddd">
+    <span style="font-family: 'Archivo',sans-serif; font-weight: 600; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #8A6200">06 — Validation</span>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;letter-spacing:-.02em;margin:16px 0 0;max-width:22ch">What testing confirmed — and what it corrected</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px">
+      <div>
+        <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; color: #8A6200">CONFIRMED</div>
+        <p style="font-size: 16px; line-height: 1.55; color: #333333; margin-top: 8px">The Garden Health score was the hook testers checked it first, unprompted, and understood the 55% framing as "room to grow" rather than failure.</p>
+      </div>
+      <div>
+        <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; color: #8A6200">CORRECTED</div>
+        <p style="font-size: 16px; line-height: 1.55; color: #333333; margin-top: 8px">Early versions buried the Plant Doctor behind the catalog. Testers expected diagnosis to be one tap from a photo that it moved to the primary nav.</p>
+      </div>
+      <div>
+        <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; color: #8A6200">REFRAMED</div>
+        <p style="font-size: 16px; line-height: 1.55; color: #333333; margin-top: 8px">Remedies had to be explicitly bee-safe. A generic pesticide suggestion would undermine the entire premise, every treatment card now carries the 🐝 Bee-Safe label.</p>
+      </div>
+    </div>
+
+    <!-- BY THE NUMBERS -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:52px;padding-top:36px;border-top:1px solid #dddddd">
+      <div>
+        <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 40px; color: #8A6200; letter-spacing: -.02em">9</div>
+        <div style="font-family: Archivo; font-size: 16px; color: #666666; margin-top: 6px; line-height: 1.4">core screens, hi-fi prototype</div>
+      </div>
+      <div>
+        <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 40px; color: #8A6200; letter-spacing: -.02em">5</div>
+        <div style="font-family: Archivo; font-size: 16px; color: #666666; margin-top: 6px; line-height: 1.4">primary nav destinations: Home, Maps, Garden, Catalog, Account</div>
+      </div>
+      <div>
+        <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 40px; color: #8A6200; letter-spacing: -.02em">2</div>
+        <div style="font-family: Archivo; font-size: 16px; color: #666666; margin-top: 6px; line-height: 1.4">personas driving every feature decision</div>
+      </div>
+      <div>
+        <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 40px; color: #8A6200; letter-spacing: -.02em">100%</div>
+        <div style="font-family: Archivo; font-size: 16px; color: #666666; margin-top: 6px; line-height: 1.4">of remedy suggestions labeled bee-safe</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REFLECTION PULL QUOTE -->
+  <div style="max-width:900px;margin:0 auto;padding:80px 32px;border-top:1px solid #dddddd;text-align:center">
+    <div style="width: 56px; height: 3px; border-radius: 100px; margin: 0 auto; background-color: #8A6200"></div>
+    <p style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-style: italic; font-size: clamp(24px,3.4vw,34px); line-height: 1.4; margin: 28px 0 0; color: #000000; text-align: center">"Engagement became the mechanic: every plant logged and pollinator spotted feeds a shared map of the community's collective impact."</p>
+  </div>
+
+  <!-- FOOTER TRANSITION -->
+  <div style="background:#0a0a0a">
+    <div style="max-width:1120px;margin:0 auto;padding:56px 32px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px">
+      <a href="nutrilearn-case-study.html" class="bee-foil" style="display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;min-height:150px">
+        <span style="font-family: Archivo; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: rgba(244,239,230,.5)">Next case study</span>
+        <div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em">NutriLearn →</div>
+          <p style="font-size:14px;color:rgba(255,255,255,.65);margin:8px 0 0">Teaching real label literacy in minutes</p>
+        </div>
+      </a>
+      <div style="border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;display:flex;flex-direction:column;justify-content:space-between">
+        <span id="contact" aria-hidden="true" style="display:block;height:0;scroll-margin-top:100px"></span><span style="font-family: Archivo; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: rgba(244,239,230,.5)">Get in touch</span>
+        <div style="margin-top:12px">
+          <copy-email email="aprasad8@depaul.edu" style="display:block;color:#fff;font-size:15px;padding:6px 0"></copy-email>
+          <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#fff;font-size:15px;padding:6px 0">LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

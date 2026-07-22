@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<script src="./copy-email.js"></script>
+<script src="./video-hover-audio.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+  html{scroll-behavior:smooth}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .site-nav a{text-decoration:none;color:#333;font-family:Archivo;font-size:14px;letter-spacing:.02em;transition:color .2s}
+  .site-nav a:hover{color:#0a0a0a}
+</style>
+<script src="./image-slot.js"></script>
+</helmet>
+
+<div style="--accent:#8f1d21;font-family:'Archivo',system-ui,sans-serif;min-height:100vh;background:#fff;color:#0a0a0a">
+
+  <div style="position:sticky;top:0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #dddddd">
+    <div style="max-width:1120px;margin:0 auto;padding:14px 40px;display:flex;align-items:center;gap:14px">
+      <a href="index.html" aria-label="Home" style="display:block;width:40px;height:40px;border-radius:50%;overflow:hidden;flex:none"><img src="uploads/logo_icon.png" alt="Anusha Prasad" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+      <div style="display:flex;flex-direction:column;gap:3px;line-height:1">
+        <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;color:#0a0a0a;letter-spacing:-.01em">Anusha Prasad</span>
+        <span style="font-family:Archivo;font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--accent);text-transform:uppercase">UX Designer &amp; Researcher</span>
+      </div>
+      <div class="site-nav" style="margin-left:auto;display:flex;gap:26px;align-items:center">
+        <a href="index.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="padding:44px clamp(24px,6vw,88px) 100px">
+
+  <div style="max-width:1200px;margin:0 auto 46px">
+    <span style="font-family: Archivo; font-size: 14px; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 700">Creative Lab · Play · Archive</span>
+    <h1 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(40px,7vw,72px);line-height:1;letter-spacing:-.03em;margin:16px 0 0;max-width:16ch">The stuff between the case studies.</h1>
+    
+  </div>
+
+  <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:220px;gap:16px">
+    <image-slot id="cl-1" style="grid-column:span 4;grid-row:span 2;width:100%;height:100%" shape="rounded" radius="20" placeholder="Photography — drop an image"></image-slot>
+    <image-slot id="cl-2" style="grid-column:span 2;width:100%;height:100%" shape="rounded" radius="20" placeholder="Sketch"></image-slot>
+    <image-slot id="cl-3" style="grid-column:span 2;width:100%;height:100%" shape="rounded" radius="20" placeholder="Flowers"></image-slot>
+    <image-slot id="cl-4" style="grid-column:span 2;width:100%;height:100%" shape="rounded" radius="20" placeholder="Experiment"></image-slot>
+    <image-slot id="cl-5" style="grid-column:span 2;width:100%;height:100%" shape="rounded" radius="20" placeholder="Chicago"></image-slot>
+    <image-slot id="cl-6" style="grid-column:span 2;width:100%;height:100%" shape="rounded" radius="20" placeholder="Study"></image-slot>
+  </div>
+
+  <div style="max-width:1200px;margin:56px auto 0">
+    <span style="font-family: Archivo; font-size: 14px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); font-weight: 700">In Motion</span>
+    <div style="margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+      <video data-hover-audio="" src="uploads/IMG_2284.mp4" muted="" loop="" autoplay="" playsinline="" controls="" preload="metadata" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000;display:block"></video>
+      <video data-hover-audio="" src="uploads/IMG_4826.mp4" muted="" loop="" autoplay="" playsinline="" controls="" preload="metadata" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000;display:block"></video>
+      <video data-hover-audio="" src="uploads/IMG_5021.mp4" muted="" loop="" autoplay="" playsinline="" controls="" preload="metadata" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000;display:block"></video>
+      <video data-hover-audio="" src="uploads/IMG_6931%202.mp4" muted="" loop="" autoplay="" playsinline="" controls="" preload="metadata" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000;display:block"></video>
+    </div>
+  </div>
+
+  <div style="max-width:1200px;margin:64px auto 0;padding-top:28px;border-top:1px solid #ececec;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap">
+    <div style="max-width:560px">
+      <span style="font-family: Archivo; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--accent); font-weight: 700">Elsewhere</span>
+      <p style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(22px,3vw,30px);letter-spacing:-.02em;line-height:1.15;margin:12px 0 0;color:#0a0a0a">A weekend side project: a quiz that matches you to a flower.</p>
+      <p style="font-size:15px;line-height:1.6;color:#555;margin:10px 0 0">Twelve questions, a bit of personality logic, and a bloom at the end. Built for fun — no research plan, no usability round, just play.</p>
+    </div>
+    <a href="https://anusha-flower-quiz.netlify.app/" target="_blank" rel="noopener" style="flex:none;text-decoration: none; color: #DD0070; font-size: 15px; border: 1px solid transparent; transition: border-color .2s; padding: 12px 20px; background-color: #FFB6DC; border-radius: 20px; align-self: center; white-space: nowrap" style-hover="border-color:#0a0a0a">The Flower Quiz ↗</a>
+  </div>
+  </div>
+
+  <!-- FOOTER TRANSITION -->
+  <div style="background:#0a0a0a;color:#fff">
+    <div style="max-width:1120px;margin:0 auto;padding:56px 40px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px">
+      <a href="index.html" style="display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;min-height:150px;transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s" style-hover="transform:translateY(-3px);border-color:#8f1d21">
+        <span style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5)">Back to work</span>
+        <div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em">Selected work →</div>
+          <p style="font-size:14px;color:rgba(255,255,255,.65);margin:8px 0 0">Four case studies across learning design, AI trust, news UX, and habit-building</p>
+        </div>
+      </a>
+      <div style="border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;display:flex;flex-direction:column;justify-content:space-between">
+        <span id="contact" aria-hidden="true" style="display:block;height:0;scroll-margin-top:100px"></span><span style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5)">Get in touch</span>
+        <div style="margin-top:12px">
+          <copy-email email="aprasad8@depaul.edu" style="display:block;color:#fff;font-size:15px;padding:6px 0"></copy-email>
+          <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#fff;font-size:15px;padding:6px 0">LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+</body>
+</html>

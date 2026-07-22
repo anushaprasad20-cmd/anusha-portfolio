@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<script src="./copy-email.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+  html{scroll-behavior:smooth}
+  *{box-sizing:border-box}
+  body{margin:0;background:#eeeeee;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit}
+  ::selection{background:#3EA2FF;color:#fff}
+  .site-nav a{text-decoration:none;color:#333;font-family:Archivo;font-size:14px;letter-spacing:.02em;transition:color .2s}
+  .site-nav a:hover{color:#0a0a0a}
+  @keyframes lbIn{from{opacity:0}to{opacity:1}}
+</style>
+<script src="./image-slot.js"></script>
+</helmet>
+
+<div style="--accent:{{accent}};--accent-d:{{accentD}};font-family:'Archivo',system-ui,sans-serif;color:#0a0a0a">
+
+  <!-- NAV -->
+  <div style="position:sticky;top:0;z-index:50;background:rgba(238,238,238,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #dddddd">
+    <div style="max-width:1120px;margin:0 auto;padding:14px 40px;display:flex;align-items:center;justify-content:space-between">
+      <div style="display:flex;align-items:center;gap:14px">
+        <a href="index.html" aria-label="Home" style="display:block;width:40px;height:40px;border-radius:50%;overflow:hidden;flex:none"><img src="uploads/logo_icon.png" alt="Anusha Prasad" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+        <div style="display:flex;flex-direction:column;gap:3px;line-height:1">
+          <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;color:#0a0a0a;letter-spacing:-.01em">Anusha Prasad</span>
+          <span style="font-family: Archivo; font-size: 12px; letter-spacing: .18em; color: #0067C6; text-transform: uppercase; font-weight: 700">UX Designer &amp; Researcher</span>
+        </div>
+      </div>
+      <div class="site-nav" style="display:flex;gap:26px;align-items:center">
+        <a href="index.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
+        <a href="https://decoy-found-18039761.figma.site/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; color: #FFFFFFEB; font-family: Archivo; font-size: 14px; letter-spacing: .04em; padding: 9px 16px; border-radius: 100px; transition: background .25s,gap .25s; background-color: #0067C6" style-hover="background:var(--accent-d);gap:13px">View the Figma prototype <span style="font-size:14px">↗</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div style="background:#0a0a0a;color:#fff">
+    <div style="max-width:1120px;margin:0 auto;padding:84px 40px 70px">
+      <div style="font-family: Archivo; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #1668B3; font-weight: 700">Project 02 &nbsp;·&nbsp; AI Product · Trust &amp; Safety UX</div>
+      <h1 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:82px;line-height:.98;letter-spacing:-.035em;margin:22px 0 0">IEP Tracker</h1>
+      <p style="font-family: 'Space Grotesk',sans-serif; font-weight: 500; font-style: italic; font-size: 27px; line-height: 1.32; color: #FFFFFF; margin: 24px 0 0; max-width: 24ch">Designing AI assistance for the one place it can't afford to be wrong.</p>
+
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);border-radius:16px;overflow:hidden;margin-top:52px">
+        <div style="background:#0a0a0a;padding:22px 24px">
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .16em; text-transform: uppercase; color: #1668B3; font-weight: 700">Role</div>
+          <div style="font-size:15px;color:#fff;margin-top:9px;line-height:1.4">UX Researcher &amp;<br>Designer · team of 4</div>
+        </div>
+        <div style="background:#0a0a0a;padding:22px 24px">
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .16em; text-transform: uppercase; color: #1668B3; font-weight: 700">My focus</div>
+          <div style="font-size:15px;color:#fff;margin-top:9px;line-height:1.4">Research synthesis,<br>visual direction, final UI</div>
+        </div>
+        <div style="background:#0a0a0a;padding:22px 24px">
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .16em; text-transform: uppercase; color: #1668B3; font-weight: 700">Tested with</div>
+          <div style="font-size:15px;color:#fff;margin-top:9px;line-height:1.4">Synthetic personas<br>+ 1 human session</div>
+        </div>
+        <div style="background:#0a0a0a;padding:22px 24px">
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .16em; text-transform: uppercase; color: #1668B3; font-weight: 700">Tools</div>
+          <div style="font-size:15px;color:#fff;margin-top:9px;line-height:1.4">Figma<br></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <div style="max-width:1120px;margin:0 auto;padding:0 40px">
+
+    <!-- 01 OVERVIEW -->
+    <section style="padding:84px 0 68px;border-bottom:1px solid #dddddd">
+      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div style="position:sticky;top:96px">
+          <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #0067C6; font-weight: 700">01</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Overview</div>
+        </div>
+        <div>
+          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:20ch">200 administrative tasks. 45 minutes to do them in.</h2>
+          <p style="font-size:18px;line-height:1.68;color:#333;margin:26px 0 0;max-width:64ch">K-12 teachers especially those managing IEP students are buried in documentation that competes directly with the instructional time they're there to provide. The result isn't a training problem. It's a <b>structural</b> one: legally mandated paperwork has grown, and prep time hasn't.</p>
+          <p style="font-size:18px;line-height:1.68;color:#333;margin:18px 0 0;max-width:64ch">This wasn't a request for "more efficient forms." The brief was to explore whether AI could <i>meaningfully</i> reduce that burden and to confront, directly, where AI assistance becomes a liability rather than a help.</p>
+          <div style="display:flex;gap:14px;margin-top:34px;flex-wrap:wrap">
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:20px 24px;flex:1;min-width:210px">
+              <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #0067C6; font-weight: 700">Who it's for</div>
+              <div style="font-size:15.5px;line-height:1.5;color:#222;margin-top:10px">Special-education teachers, paraprofessionals, and case managers.</div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:20px 24px;flex:1;min-width:210px">
+              <div style="font-family: Archivo; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: #0067C6; font-weight: 700">The real stakes</div>
+              <div style="font-size:15.5px;line-height:1.5;color:#222;margin-top:10px">Every AI output lives inside a legally binding document.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 RESEARCH -->
+    <section style="padding:76px 0 68px;border-bottom:1px solid #dddddd">
+      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div style="position:sticky;top:96px">
+          <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #0067C6; font-weight: 700">02</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Research</div>
+        </div>
+        <div>
+          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:16ch">The Compliance Paradox.</h2>
+          <p style="font-size:18px;line-height:1.68;color:#333;margin:24px 0 0;max-width:64ch">Interviews with a special-education teacher, a paraprofessional, and a case manager conducted by teammates with direct access to educators in these roles supplemented with policy research on IDEA documentation requirements and teacher-workload studies. Four insights, framed as <b>tensions</b>:</p>
+
+          <div style="display:flex;flex-direction:column;gap:12px;margin-top:32px">
+            <div style="display:grid;grid-template-columns:44px 1fr;align-items:start;gap:20px;background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:20px 24px">
+              <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 20px; color: #0067C6">01</div>
+              <div><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:17px;color:#111">Instruction becomes reactive, not proactive.</div><p style="margin:6px 0 0;font-size:15.5px;line-height:1.55;color:#444">When prep time disappears, differentiation is the first thing sacrificed.</p></div>
+            </div>
+            <div style="display:grid;grid-template-columns:44px 1fr;align-items:start;gap:20px;background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:20px 24px">
+              <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 20px; color: #0067C6">02</div>
+              <div><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:17px;color:#111">Data lives in silos.</div><p style="margin:6px 0 0;font-size:15.5px;line-height:1.55;color:#444">Paper tally sheets, scattered emails, no centralized record turning staff into "data couriers" instead of analysts of student progress.</p></div>
+            </div>
+            <div style="display:grid;grid-template-columns:44px 1fr;align-items:start;gap:20px;background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:20px 24px">
+              <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 20px; color: #0067C6">03</div>
+              <div><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:17px;color:#111">Verified trust is the adoption barrier.</div><p style="margin:6px 0 0;font-size:15.5px;line-height:1.55;color:#444">Teachers won't use a tool unless they can trace exactly where a number or summary came from.</p></div>
+            </div>
+            <div style="display:grid;grid-template-columns:44px 1fr;align-items:start;gap:20px;background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:20px 24px">
+              <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 20px; color: #0067C6">04</div>
+              <div><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:17px;color:#111">Drudgery pushes teachers away.</div><p style="margin:6px 0 0;font-size:15.5px;line-height:1.55;color:#444">Paperwork actively displaces the meaningful work 1:1 instruction, collaboration that drew people to teaching.</p></div>
+            </div>
+          </div>
+
+          <div style="background:#0a0a0a;color:#fff;border-radius:20px;padding:32px 36px;margin-top:26px">
+            <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; text-transform: uppercase; color: #0081F8; font-weight: 700">The synthesis insight</div>
+            <p style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:23px;line-height:1.4;letter-spacing:-.01em;margin:14px 0 0;max-width:34ch">Any AI tool here lives inside a legally binding document. The more useful the AI is, the more dangerous it is if it's wrong.</p>
+            <p style="font-size:15px;line-height:1.6;color:rgba(255,255,255,.7);margin:16px 0 0;max-width:60ch">That's the <b>Compliance Paradox</b>&nbsp;and it shaped every design decision downstream.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 DESIGN -->
+    <section style="padding:76px 0 68px;border-bottom:1px solid #dddddd" id="prototype">
+      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div style="position:sticky;top:96px">
+          <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #0067C6; font-weight: 700">03</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Design</div>
+        </div>
+        <div>
+          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:16ch">An assistant, not an author.</h2>
+          <p style="font-size:18px;line-height:1.68;color:#333;margin:24px 0 0;max-width:64ch">Three core flows carried the product and one rule governed all of them: <b>every AI-generated element was designed to look visually distinct from human-authored content.</b> A deliberate trust signal, not a UI default.</p>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:34px">
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+              <button onClick="{{ openShot }}" data-src="uploads/iep_scr1.webp" style="display:block;width:100%;height:200px;padding:0;border:none;background:#f4f7fa;cursor:zoom-in"><img src="uploads/iep_scr1.webp" alt="IEP Tracker flow screen" style="width:100%;height:100%;object-fit:contain;display:block"></button>
+              <div style="padding:20px 22px">
+                <div style="font-family: Archivo; font-size: 14px; color: #0067C6; font-weight: 700">Flow 01</div>
+                <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em;margin-top:7px">Student Overview</div>
+                <p style="font-size:14px;line-height:1.55;color:#444;margin:8px 0 0">AI-generated progress summaries, visibly marked as machine-drafted rather than teacher-written.</p>
+              </div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+              <button onClick="{{ openShot }}" data-src="uploads/iep_scr2.webp" style="display:block;width:100%;height:200px;padding:0;border:none;background:#f4f7fa;cursor:zoom-in"><img src="uploads/iep_scr2.webp" alt="IEP Tracker flow screen" style="width:100%;height:100%;object-fit:contain;display:block"></button>
+              <div style="padding:20px 22px">
+                <div style="font-family: Archivo; font-size: 14px; color: #0067C6; font-weight: 700">Flow 02</div>
+                <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em;margin-top:7px">Goal creation</div>
+                <p style="font-size:14px;line-height:1.55;color:#444;margin:8px 0 0">AI suggests draft goals; the teacher shapes, accepts, or rejects each one before it counts.</p>
+              </div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;overflow:hidden;display:flex;flex-direction:column">
+              <button onClick="{{ openShot }}" data-src="uploads/iep_scr3.webp" style="display:block;width:100%;height:200px;padding:0;border:none;background:#f4f7fa;cursor:zoom-in"><img src="uploads/iep_scr3.webp" alt="IEP Tracker flow screen" style="width:100%;height:100%;object-fit:contain;display:block"></button>
+              <div style="padding:20px 22px">
+                <div style="font-family: Archivo; font-size: 14px; color: #0067C6; font-weight: 700">Flow 03</div>
+                <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em;margin-top:7px">Pending Approvals</div>
+                <p style="font-size:14px;line-height:1.55;color:#444;margin:8px 0 0">A single dashboard where nothing AI-touched becomes official until a human signs off.</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 14px; align-items: flex-start; margin-top: 26px; border-radius: 16px; padding: 22px 26px; background-color: #EBF5FF">
+            <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 15px; color: #0067C6; flex: none; padding-top: 1px">Key decision</div>
+            <p style="font-size:15.5px;line-height:1.6;color:#333;margin:0;max-width:60ch">AI content and human content never share a visual language. The moment a teacher glances at a screen, they can tell what a machine drafted and what a person wrote a prerequisite for accountability in a legal document.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 TESTING (CENTERPIECE) -->
+    <section style="padding:76px 0 68px;border-bottom:1px solid #dddddd">
+      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div style="position:sticky;top:96px">
+          <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #0067C6; font-weight: 700">04</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Testing &amp; validation</div>
+        </div>
+        <div>
+          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:18ch">Stress-testing trust, not just usability.</h2>
+          <p style="font-size:18px;line-height:1.68;color:#333;margin:24px 0 0;max-width:66ch">To explore how different stakeholders would react under realistic emotional and professional pressure, we combined <b>synthetic user testing</b> (AI-simulated personas for a teacher, a parent, and an administrator) with <b>one human usability session</b> and an <b>AI-assisted heuristic review</b>. This surfaced domain-specific risks legal, ethical, and emotional that a single round of standard usability testing likely wouldn't have caught.</p>
+
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;margin:38px 0 0">What broke</h3>
+          <div style="display:flex;flex-direction:column;gap:12px;margin-top:18px">
+            <div style="background:#0a0a0a;color:#fff;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
+              <div style="font-family: Archivo; font-size: 16px; color: #0081F8; letter-spacing: .06em; font-weight: 700">TEACHER<br>PERSONA</div>
+              <p style="margin:0;font-size:16px;line-height:1.58;color:rgba(255,255,255,.92)">Caught that automated goals ignored individual disability context flagging a hard-to-easy mismatch a generic test wouldn't surface.</p>
+            </div>
+            <div style="background:#0a0a0a;color:#fff;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
+              <div style="font-family: Archivo; font-size: 16px; color: #0081F8; letter-spacing: .06em; font-weight: 700">PARENT<br>PERSONA</div>
+              <p style="margin:0;font-size:16px;line-height:1.58;color:rgba(255,255,255,.92)">Surfaced a deep trust failure: AI "positive spin" summaries ("developing well") that contradicted the underlying data (50% progress).</p>
+            </div>
+            <div style="background:#0a0a0a;color:#fff;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
+              <div style="font-family: Archivo; font-size: 16px; color: #0081F8; letter-spacing: .06em; font-weight: 700">ADMIN<br>PERSONA</div>
+              <p style="margin:0;font-size:16px;line-height:1.58;color:rgba(255,255,255,.92)">Froze before clicking any AI-generation button because the interface never explained where sensitive FERPA data was going.</p>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:16px;padding:22px 26px;display:grid;grid-template-columns:130px 1fr;gap:22px;align-items:start">
+              <div style="font-family: Archivo; font-size: 16px; color: #0067C6; letter-spacing: .06em; font-weight: 700">HUMAN<br>SESSION</div>
+              <p style="margin:0;font-size:16px;line-height:1.58;color:#2a2a2a">Confirmed the core finding: people are open to AI assistance but want a <b>human checkpoint</b> before anything becomes official.</p>
+            </div>
+          </div>
+
+          <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;margin:40px 0 0">What we built in response</h3>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:18px">
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;padding:24px 26px">
+              <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 34px; color: #0067C6; letter-spacing: -.03em">01</div>
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em;margin-top:10px">"Show Your Work" citations</div>
+              <p style="font-size:14.5px;line-height:1.56;color:#444;margin:10px 0 0">AI progress claims become hoverable, showing the exact assessment data behind them.</p>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;padding:24px 26px">
+              <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 34px; color: #0067C6; letter-spacing: -.03em">02</div>
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em;margin-top:10px">Insufficient-data empty state</div>
+              <p style="font-size:14.5px;line-height:1.56;color:#444;margin:10px 0 0">Rather than force a trend from 1–2 data points, the system admits it doesn't have enough to say anything reliable yet.</p>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;padding:24px 26px">
+              <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 34px; color: #0067C6; letter-spacing: -.03em">03</div>
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:-.01em;margin-top:10px">Draft vs. Official friction gate</div>
+              <p style="font-size:14.5px;line-height:1.56;color:#444;margin:10px 0 0">AI-generated text is visually quarantined until a human explicitly checks "I have reviewed this for accuracy and compliance."</p>
+            </div>
+          </div>
+
+          <!-- METRICS -->
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ddd;border:1px solid #ddd;border-radius:20px;overflow:hidden;margin-top:26px">
+            <div style="background:#eeeeee;padding:26px 28px">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:44px;letter-spacing:-.03em;color:#0a0a0a">3</div>
+              <div style="font-size:14px;color:#555;margin-top:4px;line-height:1.4">AI-specific risk categories identified</div>
+            </div>
+            <div style="background:#eeeeee;padding:26px 28px">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:44px;letter-spacing:-.03em;color:#0a0a0a">3</div>
+              <div style="font-size:14px;color:#555;margin-top:4px;line-height:1.4">design solutions shipped to prototype</div>
+            </div>
+            <div style="background:#eeeeee;padding:26px 28px">
+              <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:44px;letter-spacing:-.03em;color:#0a0a0a">4</div>
+              <div style="font-size:14px;color:#555;margin-top:4px;line-height:1.4">stakeholder perspectives tested: teacher, parent, admin, HCI expert</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 REFLECTION -->
+    <section style="padding:76px 0 84px">
+      <div style="display:grid;grid-template-columns:210px 1fr;gap:48px;align-items:start">
+        <div style="position:sticky;top:96px">
+          <div style="font-family: Archivo; font-size: 16px; letter-spacing: .16em; color: #0067C6; font-weight: 700">05</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em;margin-top:8px">Reflection</div>
+        </div>
+        <div>
+          <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:1.08;letter-spacing:-.025em;margin:0;max-width:22ch">AI is a brainstorming partner, not a witness.</h2>
+          <p style="font-size:18px;line-height:1.68;color:#333;margin:24px 0 0;max-width:66ch">Synthetic testing surfaced professional and ethical risks a single human session didn't reach, but it also generated "low-hanging fruit" feedback and occasionally produced unrealistic, exaggerated personas. The conclusion: <b>AI accelerates ideation and reveals blind spots, but real educator testing remains essential before anything ships.</b></p>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px">
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;padding:26px 28px">
+              <div style="font-family: Archivo; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: #0067C6; font-weight: 700">What synthetic testing did well</div>
+              <p style="font-size:16px;line-height:1.62;color:#2a2a2a;margin:12px 0 0">Reached emotional and legal failure modes fast. The parent's trust break, the admin's FERPA freeze that a single usability session likely wouldn't have hit.</p>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e2e2;border-radius:20px;padding:26px 28px">
+              <div style="font-family: Archivo; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: #0067C6; font-weight: 700">Next steps</div>
+              <p style="font-size:16px;line-height:1.62;color:#2a2a2a;margin:12px 0 0">Test with a fully interactive prototype rather than screenshots, and prioritize real educators and case managers over synthetic personas for the next round.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- FOOTER TRANSITION -->
+  <div style="background:#0a0a0a;color:#fff">
+    <div style="max-width:1120px;margin:0 auto;padding:56px 40px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px">
+      <a href="rethinking-cnn-case-study.html" style="display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;min-height:150px;transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s" style-hover="transform:translateY(-3px);border-color:var(--accent)">
+        <span style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5)">Next case study</span>
+        <div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em">Rethinking CNN →</div>
+          <p style="font-size:14px;color:rgba(255,255,255,.65);margin:8px 0 0">Fixing information overload in digital news</p>
+        </div>
+      </a>
+      <div style="border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;display:flex;flex-direction:column;justify-content:space-between">
+        <span id="contact" aria-hidden="true" style="display:block;height:0;scroll-margin-top:100px"></span><span style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5)">Get in touch</span>
+        <div style="margin-top:12px">
+          <copy-email email="aprasad8@depaul.edu" style="display:block;color:#fff;font-size:15px;padding:6px 0"></copy-email>
+          <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#fff;font-size:15px;padding:6px 0">LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeShot }}" style="position:fixed;inset:0;z-index:9999;background:rgba(10,10,10,.85);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:48px;cursor:zoom-out;animation:lbIn .2s ease">
+      <img src="{{ lightboxSrc }}" alt="IEP Tracker flow, enlarged" style="max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 30px 90px -20px rgba(0,0,0,.8);background:#fff" onClick="{{ stopClick }}">
+      <button onClick="{{ closeShot }}" aria-label="Close" style="position:fixed;top:24px;right:28px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.4);cursor:pointer;font-size:22px;line-height:1;color:#fff;display:flex;align-items:center;justify-content:center;transition:background .2s" style-hover="background:#fff;color:#0a0a0a">×</button>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1200,&quot;height&quot;:900},&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#3EA2FF&quot;,&quot;options&quot;:[&quot;#3EA2FF&quot;,&quot;#32587C&quot;,&quot;#75181b&quot;,&quot;#8f1d21&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Theme&quot;}}">
+class Component extends DCLogic {
+  state = { shot: null };
+  componentDidMount() {
+    this._key = (e) => { if (e.key === 'Escape') this.setState({ shot: null }); };
+    window.addEventListener('keydown', this._key);
+  }
+  componentWillUnmount() { window.removeEventListener('keydown', this._key); }
+  shade(hex, f) {
+    try {
+      const h = hex.replace('#', '');
+      const n = parseInt(h.length === 3 ? h.split('').map(c => c + c).join('') : h, 16);
+      let r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+      r = Math.round(r * f); g = Math.round(g * f); b = Math.round(b * f);
+      return '#' + [r, g, b].map(v => v.toString(16).padStart(2, '0')).join('');
+    } catch (e) { return hex; }
+  }
+  renderVals() {
+    const accent = this.props.accent || '#3EA2FF';
+    return {
+      accent, accentD: this.shade(accent, 0.78),
+      lightboxOpen: this.state.shot != null,
+      lightboxSrc: this.state.shot,
+      openShot: (e) => this.setState({ shot: e.currentTarget.dataset.src }),
+      closeShot: () => this.setState({ shot: null }),
+      stopClick: (e) => e.stopPropagation()
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<script src="./copy-email.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+  html{scroll-behavior:smooth}
+  *{box-sizing:border-box}
+  body{margin:0;background:#eeeeee;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit}
+  ::selection{background:#B51728;color:#fff}
+  img{max-width:100%;display:block}
+  .cnn-foil{position:relative;overflow:hidden}
+  .cnn-foil::after{content:"";position:absolute;top:0;right:0;width:60px;height:60px;pointer-events:none;background:linear-gradient(135deg,transparent 50%,rgba(181,23,40,.35) 50%,rgba(181,23,40,.1) 63%,transparent 64%);opacity:0;transform:translate(6px,-6px);transition:opacity .3s ease,transform .3s ease}
+  .cnn-foil:hover::after{opacity:1;transform:none}
+  .cnn-foil:hover{transform:translateY(-3px);border-color:#B51728!important}
+  .cnn-foil{transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s}
+  .cnn-nav a{text-decoration:none;color:#333;font-family:Archivo;font-size:14px;letter-spacing:.02em;transition:color .2s}
+  .cnn-nav a:hover{color:#0a0a0a}
+  @keyframes lbIn{from{opacity:0}to{opacity:1}}
+</style>
+</helmet>
+
+<div style="font-family:'Archivo',system-ui,sans-serif;background:#eeeeee;color:#0a0a0a;min-height:100vh">
+
+  <!-- SITE HEADER -->
+  <div style="position:sticky;top:0;z-index:50;background:rgba(238,238,238,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #dddddd">
+  <div style="max-width:1120px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between">
+    <div style="display:flex;align-items:center;gap:14px">
+      <a href="index.html" aria-label="Home" style="display:block;width:44px;height:44px;border-radius:50%;overflow:hidden;flex:none"><img src="uploads/logo_icon.png" alt="Anusha Prasad" style="width:100%;height:100%;object-fit:cover"></a>
+      <div style="display:flex;flex-direction:column;gap:3px;line-height:1">
+        <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:16px;color:#0a0a0a;letter-spacing:-.01em">Anusha Prasad</span>
+        <span style="font-family: Archivo; font-size: 12px; letter-spacing: .18em; color: #B51728; text-transform: uppercase; font-weight: 700">UX Designer &amp; Researcher</span>
+      </div>
+    </div>
+    <div class="cnn-nav" style="display:flex;gap:28px;align-items:center">
+      <a href="index.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+  </div>
+
+  <!-- 01 HERO -->
+  <div style="max-width:1120px;margin:0 auto;padding:72px 32px 56px">
+    <span style="font-family: Archivo; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #B51728; font-weight: 700">01 — Rethinking CNN</span>
+    <h1 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(40px,6vw,68px);line-height:1.05;letter-spacing:-.03em;margin:20px 0 0;max-width:16ch">Untangling a <span style="font-style: italic; font-weight: 700;">chaotic</span> content network into a site people can navigate easily</h1>
+    <p style="font-size:19px;line-height:1.65;color:#333333;max-width:56ch;margin:26px 0 0">CNN's digital properties had grown into a sprawling <span style="font-style:italic">network</span> of sections, subsections, and one-off pages. Readers weren't lost by accident — the architecture was the <span style="font-style:italic">mess</span>. This case study walks through the heuristic audit, card sort, tree test, and restructured sitemap that brought it back under control.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:28px">
+      <span style="font-family: Archivo; font-size: 16px; color: #B51728; border: 1px solid #B51728; border-radius: 100px; padding: 7px 14px">Heuristic Evaluation</span>
+      <span style="font-family: Archivo; font-size: 16px; color: #B51728; border: 1px solid #B51728; border-radius: 100px; padding: 7px 14px">Card Sorting</span>
+      <span style="font-family: Archivo; font-size: 16px; color: #B51728; border: 1px solid #B51728; border-radius: 100px; padding: 7px 14px">Tree Testing</span>
+      <span style="font-family: Archivo; font-size: 16px; color: #B51728; border: 1px solid #B51728; border-radius: 100px; padding: 7px 14px">Information Architecture</span>
+    </div>
+
+    <!-- headline metrics -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px;padding-top:36px;border-top:1px solid #dddddd">
+      <div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;color:#B51728;letter-spacing:-.02em">85.7%</div>
+        <div style="font-family: Archivo; font-size: 16px; color: #666666; margin-top: 6px; line-height: 1.4">Task success rate:<br>live political coverage</div>
+      </div>
+      <div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;color:#B51728;letter-spacing:-.02em">83.3%</div>
+        <div style="font-family: Archivo; font-size: 16px; color: #666666; margin-top: 6px; line-height: 1.4">Task success rate:<br>newsletter subscribe path</div>
+      </div>
+      <div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;color:#B51728;letter-spacing:-.02em">3.42</div>
+        <div style="font-family: Archivo; font-size: 16px; color: #666666; margin-top: 6px; line-height: 1.4">Avg. heuristic score<br>across both tasks (of 4)</div>
+      </div>
+      <div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:40px;color:#B51728;letter-spacing:-.02em">6</div>
+        <div style="font-family: Archivo; font-size: 16px; color: #666666; margin-top: 6px; line-height: 1.4">Top-level sections in<br>the restructured IA</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 02 OVERVIEW -->
+  <div style="max-width:1120px;margin:0 auto;padding:64px 32px;display:grid;grid-template-columns:1fr 1.6fr;gap:56px;border-top:1px solid #dddddd">
+    <span style="font-family: Archivo; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #B51728; font-weight: 700">02 — Overview</span>
+    <div>
+      <p style="font-size:18px;line-height:1.7;color:#2a2a2a;margin:0;max-width:58ch">CNN's site has accumulated years of sections bolted onto sections; Breaking News, Business, Health, Multimedia, and a long tail of "I don't know where this goes." Readers came to complete a task (read a business story, save an article, subscribe to a newsletter) and instead had to guess. My job was to find out exactly where the model broke down, and rebuild it around how people actually think the content should be found.</p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px">
+        <div>
+          <div style="font-family: Archivo; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #B51728; font-weight: 700">Role</div>
+          <p style="font-size: 16px; margin: 8px 0 0; color: #2a2a2a">UX Researcher &amp; Designer</p>
+        </div>
+        <div>
+          <div style="font-family: Archivo; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #B51728; font-weight: 700">Team</div>
+          <p style="font-size: 16px; margin: 8px 0 0; color: #2a2a2a">3 researchers, HCI 457</p>
+        </div>
+        <div>
+          <div style="font-family: Archivo; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #B51728; font-weight: 700">Methods</div>
+          <p style="font-size: 16px; margin: 8px 0 0; color: #2a2a2a">Heuristic eval, card sort, tree test, IA redesign</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 03 AUDIT -->
+  <div style="max-width:1120px;margin:0 auto;padding:64px 32px;border-top:1px solid #dddddd">
+    <span style="font-family: Archivo; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #B51728; font-weight: 700">03 — Audit</span>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;letter-spacing:-.02em;margin:16px 0 0;max-width:20ch">Two tasks, three reviewers, and Nielsen's ten heuristics</h2>
+    <p style="font-size:17px;line-height:1.65;color:#333333;max-width:62ch;margin:20px 0 0">Before the architecture, we ran a structured heuristic evaluation of the existing CNN app across two representative tasks; navigating to a Business article, and finding Saved Stories. Three reviewers scored each heuristic 1–4 and logged what worked, what didn't, and a concrete recommendation.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px">
+      <a href="uploads/cnn-heuristic-1.png" target="_blank" rel="noopener" class="cnn-foil" style="display:block;border:1px solid #d5d5d5;border-radius:16px;overflow:hidden;background:#f4efe6">
+        <img src="uploads/th_heuristic1.webp" alt="Heuristic evaluation — Task 1, Business section navigation">
+      </a>
+      <a href="uploads/cnn-heuristic-2.png" target="_blank" rel="noopener" class="cnn-foil" style="display:block;border:1px solid #d5d5d5;border-radius:16px;overflow:hidden;background:#f4efe6">
+        <img src="uploads/th_heuristic2.webp" alt="Heuristic evaluation — Task 2, Saved Stories navigation">
+      </a>
+    </div>
+    <p style="font-size:15.5px;line-height:1.6;color:#666666;margin-top:16px">Recurring findings: saved-content affordances were buried and gave no persistent feedback, section names overlapped ("Markets" vs. "Business"), and there was no undo path when a save was accidentally removed.</p>
+  </div>
+
+  <!-- 04 RESEARCH FINDINGS -->
+  <div style="max-width:1120px;margin:0 auto;padding:64px 32px;border-top:1px solid #dddddd">
+    <span style="font-family: Archivo; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #B51728; font-weight: 700">04 — Research Findings</span>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;letter-spacing:-.02em;margin:16px 0 0;max-width:22ch">Card sort revealed where the mental model diverged</h2>
+    <p style="font-size:17px;line-height:1.65;color:#333333;max-width:62ch;margin:20px 0 0">An open card sort across the full CNN content inventory: news categories, multimedia, corporate pages, and engagement features. They showed strong, confident groupings around News Sections and Search &amp; Navigation, but real disagreement on where interactive features (comments, polls, notifications) belonged. That ambiguity became the starting point for the new IA.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px">
+      <div style="border:1px solid #d5d5d5;border-radius:16px;background:#f4efe6;padding:28px 30px">
+        <div style="font-family: Archivo; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #2f8f4e; font-weight: 700">Confident groupings</div>
+        <p style="font-size:14px;line-height:1.5;color:#666;margin:6px 0 16px">High agreement across participants</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-family:Archivo;font-size:15px;color:#2f8f4e;border:1px solid #2f8f4e;border-radius:100px;padding:6px 13px">News Sections</span>
+          <span style="font-family:Archivo;font-size:15px;color:#2f8f4e;border:1px solid #2f8f4e;border-radius:100px;padding:6px 13px">Search &amp; Navigation</span>
+          <span style="font-family:Archivo;font-size:15px;color:#2f8f4e;border:1px solid #2f8f4e;border-radius:100px;padding:6px 13px">Multimedia</span>
+        </div>
+      </div>
+      <div style="border:1px solid #d5d5d5;border-radius:16px;background:#f4efe6;padding:28px 30px">
+        <div style="font-family: Archivo; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #B51728; font-weight: 700">Contested items</div>
+        <p style="font-size:14px;line-height:1.5;color:#666;margin:6px 0 16px">Split on where interactive features belong</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <span style="font-family:Archivo;font-size:15px;color:#B51728;border:1px dashed #B51728;border-radius:100px;padding:6px 13px">Comments</span>
+          <span style="font-family:Archivo;font-size:15px;color:#B51728;border:1px dashed #B51728;border-radius:100px;padding:6px 13px">Polls</span>
+          <span style="font-family:Archivo;font-size:15px;color:#B51728;border:1px dashed #B51728;border-radius:100px;padding:6px 13px">Notifications</span>
+        </div>
+        <p style="font-size:14px;line-height:1.5;color:#333;margin:16px 0 0">→ Resolved into a single <strong>User Engagement</strong> branch</p>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em;margin:48px 0 0">Tree testing confirmed the new structure held up</h3>
+    <p style="font-size:17px;line-height:1.65;color:#333333;max-width:62ch;margin:16px 0 0">With a proposed tree in hand, we tested it against real find-it tasks. Readers found live political coverage correctly 85.7% of the time, and the newsletter subscribe path 83.3% of the time. Both a marked improvement over the flat, overlapping structure we audited.</p>
+    <div style="border:1px solid #d5d5d5;border-radius:16px;background:#f4efe6;padding:32px 34px;margin-top:24px;display:flex;flex-direction:column;gap:26px">
+      <div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:16px">
+          <span style="font-family:Archivo;font-size:16px;font-weight:600;color:#2a2a2a">Live political coverage</span>
+          <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#B51728">85.7%</span>
+        </div>
+        <div style="margin-top:10px;height:14px;border-radius:100px;background:#e2dccf;overflow:hidden;display:flex">
+          <div style="width:85.7%;background:#B51728"></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;margin-top:7px;font-family:Archivo;font-size:13px;color:#777"><span>Found the correct path</span><span>14.3% took a wrong turn</span></div>
+      </div>
+      <div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:16px">
+          <span style="font-family:Archivo;font-size:16px;font-weight:600;color:#2a2a2a">Newsletter subscribe path</span>
+          <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#B51728">83.3%</span>
+        </div>
+        <div style="margin-top:10px;height:14px;border-radius:100px;background:#e2dccf;overflow:hidden;display:flex">
+          <div style="width:83.3%;background:#B51728"></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;margin-top:7px;font-family:Archivo;font-size:13px;color:#777"><span>Found the correct path</span><span>16.7% took a wrong turn</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 05 RESTRUCTURING PHASES -->
+  <div style="max-width:1120px;margin:0 auto;padding:64px 32px;border-top:1px solid #dddddd">
+    <span style="font-family: Archivo; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #B51728; font-weight: 700">05 — Restructuring</span>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;letter-spacing:-.02em;margin:16px 0 0;max-width:22ch">From a flat sprawl to six clear top-level sections</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px">
+      <div>
+        <div style="font-family: Archivo; font-size: 16px; letter-spacing: .14em; color: #B51728">PHASE 1</div>
+        <p style="font-size:15.5px;line-height:1.55;color:#333333;margin-top:8px">Group the full content inventory using card-sort consensus, isolating the categories readers already agreed on.</p>
+      </div>
+      <div>
+        <div style="font-family: Archivo; font-size: 16px; letter-spacing: .14em; color: #B51728">PHASE 2</div>
+        <p style="font-size:15.5px;line-height:1.55;color:#333333;margin-top:8px">Resolve the disputed items (comments, polls, notifications) into a single "User Engagement" branch instead of scattering them.</p>
+      </div>
+      <div>
+        <div style="font-family: Archivo; font-size: 16px; letter-spacing: .14em; color: #B51728">PHASE 3</div>
+        <p style="font-size:15.5px;line-height:1.55;color:#333333;margin-top:8px">Validate the resulting tree with tree testing before handing it off as the new sitemap.</p>
+      </div>
+    </div>
+    <a href="uploads/cnn-sitemap-after.png" target="_blank" rel="noopener" class="cnn-foil" style="display:block;border:1px solid #d5d5d5;border-radius:16px;overflow:hidden;background:#fff;margin-top:36px">
+      <img src="uploads/th_sitemap.webp" alt="Restructured CNN website sitemap">
+    </a>
+  </div>
+
+  <!-- 06 WIREFRAMES -->
+  <div style="max-width:1120px;margin:0 auto;padding:64px 32px;border-top:1px solid #dddddd">
+    <span style="font-family: Archivo; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #B51728; font-weight: 700">06 — Wireframes</span>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:34px;letter-spacing:-.02em;margin:16px 0 0;max-width:22ch">Walking the two audited tasks through the new structure</h2>
+    <p style="font-size:17px;line-height:1.65;color:#333333;max-width:62ch;margin:20px 0 0">Annotated wireframes traced each task end to end. Business section browsing, and the Saved Stories flow were calling out exactly where the redesign resolved the friction points from the audit.</p>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px">
+      <a href="uploads/cnn-wire-1.png" target="_blank" rel="noopener" class="cnn-foil" style="display:block;border:1px solid #d5d5d5;border-radius:16px;overflow:hidden;background:#fff">
+        <img src="uploads/th_wire1.webp" alt="Wireframe — Business section task flow">
+      </a>
+      <a href="uploads/cnn-wire-2.png" target="_blank" rel="noopener" class="cnn-foil" style="display:block;border:1px solid #d5d5d5;border-radius:16px;overflow:hidden;background:#fff">
+        <img src="uploads/th_wire2.webp" alt="Wireframe — Technology subsection &amp; article">
+      </a>
+      <a href="uploads/cnn-wire-3.png" target="_blank" rel="noopener" class="cnn-foil" style="display:block;border:1px solid #d5d5d5;border-radius:16px;overflow:hidden;background:#fff">
+        <img src="uploads/th_wire3.webp" alt="Wireframe — Saved Stories task flow">
+      </a>
+    </div>
+  </div>
+
+  <!-- REFLECTION PULL QUOTE -->
+  <div style="max-width:900px;margin:0 auto;padding:80px 32px;border-top:1px solid #dddddd;text-align:center">
+    <div style="width: 56px; height: 3px; border-radius: 100px; margin: 0 auto; background-color: #B51728"></div>
+    <p style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-style:italic;font-size:clamp(24px,3.4vw,34px);line-height:1.4;margin:28px 0 0;color:#0a0a0a">"The redesign traded density for direction, fewer choices per screen, and a structure readers could predict before they ever clicked."</p>
+  </div>
+
+  <!-- RESEARCH ARTIFACTS -->
+  <div style="max-width:1120px;margin:0 auto;padding:0 32px 64px;border-top:1px solid #dddddd;padding-top:64px">
+    <span style="font-family: Archivo; font-size: 16px; letter-spacing: .2em; text-transform: uppercase; color: #B51728; font-weight: 700">07 — Research Artifacts</span>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:28px;letter-spacing:-.02em;margin:16px 0 28px">The full set</h2>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+      <button onClick="{{ openArtifact }}" data-src="uploads/cnn-card-sort.png" class="cnn-foil" style="display:block;padding:0;border:1px solid #d5d5d5;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#f4efe6"><img src="uploads/th_card_sort.webp" alt="Card sort results" style="aspect-ratio:16/9;object-fit:cover;width:100%"></button>
+      <button onClick="{{ openArtifact }}" data-src="uploads/cnn-heuristic-1.png" class="cnn-foil" style="display:block;padding:0;border:1px solid #d5d5d5;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#f4efe6"><img src="uploads/th_heuristic1.webp" alt="Heuristic evaluation, Task 1" style="aspect-ratio:16/9;object-fit:cover;width:100%"></button>
+      <button onClick="{{ openArtifact }}" data-src="uploads/cnn-heuristic-2.png" class="cnn-foil" style="display:block;padding:0;border:1px solid #d5d5d5;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#f4efe6"><img src="uploads/th_heuristic2.webp" alt="Heuristic evaluation, Task 2" style="aspect-ratio:16/9;object-fit:cover;width:100%"></button>
+      <button onClick="{{ openArtifact }}" data-src="uploads/cnn-tree-test.png" class="cnn-foil" style="display:block;padding:0;border:1px solid #d5d5d5;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#f4efe6"><img src="uploads/th_treetest.webp" alt="Tree test results" style="aspect-ratio:16/9;object-fit:cover;width:100%"></button>
+      <button onClick="{{ openArtifact }}" data-src="uploads/cnn-sitemap-after.png" class="cnn-foil" style="display:block;padding:0;border:1px solid #d5d5d5;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#fff"><img src="uploads/th_sitemap.webp" alt="Restructured sitemap" style="aspect-ratio:16/9;object-fit:cover;width:100%"></button>
+      <button onClick="{{ openArtifact }}" data-src="uploads/cnn-wire-1.png" class="cnn-foil" style="display:block;padding:0;border:1px solid #d5d5d5;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#fff"><img src="uploads/th_wire1.webp" alt="Wireframe 1" style="aspect-ratio:16/9;object-fit:cover;width:100%"></button>
+      <button onClick="{{ openArtifact }}" data-src="uploads/cnn-wire-2.png" class="cnn-foil" style="display:block;padding:0;border:1px solid #d5d5d5;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#fff"><img src="uploads/th_wire2.webp" alt="Wireframe 2" style="aspect-ratio:16/9;object-fit:cover;width:100%"></button>
+      <button onClick="{{ openArtifact }}" data-src="uploads/cnn-wire-3.png" class="cnn-foil" style="display:block;padding:0;border:1px solid #d5d5d5;border-radius:12px;overflow:hidden;cursor:zoom-in;background:#fff"><img src="uploads/th_wire3.webp" alt="Wireframe 3" style="aspect-ratio:16/9;object-fit:cover;width:100%"></button>
+    </div>
+  </div>
+
+  <!-- FOOTER TRANSITION -->
+  <div style="background:#0a0a0a">
+    <div style="max-width:1120px;margin:0 auto;padding:56px 32px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px">
+      <a href="beefriendly-case-study.html" class="cnn-foil" style="display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;min-height:150px">
+        <span style="font-family: Archivo; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5)">Next case study</span>
+        <div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.02em">BeeFriendly →</div>
+          <p style="font-size:14px;color:rgba(255,255,255,.65);margin:8px 0 0">Gamified UX for urban ecological preservation</p>
+        </div>
+      </a>
+      <div style="border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px 30px;display:flex;flex-direction:column;justify-content:space-between">
+        <span id="contact" aria-hidden="true" style="display:block;height:0;scroll-margin-top:100px"></span><span style="font-family: Archivo; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5)">Get in touch</span>
+        <div style="margin-top:12px">
+          <copy-email email="aprasad8@depaul.edu" style="display:block;color:#fff;font-size:15px;padding:6px 0"></copy-email>
+          <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" style="display:block;text-decoration:none;color:#fff;font-size:15px;padding:6px 0">LinkedIn ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeLightbox }}" style="position:fixed;inset:0;z-index:9999;background:rgba(14,9,7,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:48px;cursor:zoom-out;animation:lbIn .2s ease">
+      <img src="{{ lightboxSrc }}" alt="Research artifact, enlarged" style="max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 30px 90px -20px rgba(0,0,0,.8);background:#fff" onClick="{{ stopClick }}">
+      <button onClick="{{ closeLightbox }}" aria-label="Close" style="position:fixed;top:24px;right:28px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.4);cursor:pointer;font-size:22px;line-height:1;color:#fff;display:flex;align-items:center;justify-content:center;transition:background .2s" style-hover="background:#fff;color:#0a0a0a">×</button>
+      <a href="{{ lightboxSrc }}" target="_blank" rel="noopener" onClick="{{ stopClick }}" style="position:fixed;bottom:26px;right:28px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.05em;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:100px;padding:9px 16px;background:rgba(0,0,0,.4);transition:background .2s" style-hover="background:#B51728">Open full size ↗</a>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { src: null };
+  componentDidMount() {
+    this._key = (e) => { if (e.key === 'Escape') this.setState({ src: null }); };
+    window.addEventListener('keydown', this._key);
+  }
+  componentWillUnmount() { window.removeEventListener('keydown', this._key); }
+  renderVals() {
+    return {
+      lightboxOpen: this.state.src != null,
+      lightboxSrc: this.state.src,
+      openArtifact: (e) => this.setState({ src: e.currentTarget.dataset.src }),
+      closeLightbox: () => this.setState({ src: null }),
+      stopClick: (e) => e.stopPropagation()
+    };
+  }
+}
+</script>
+</body>
+</html>

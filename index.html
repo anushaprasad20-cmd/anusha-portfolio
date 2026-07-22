@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<template id="__bundler_thumbnail" data-bg-color="#5a201b">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#5a201b"/>
+    <rect x="120" y="150" width="470" height="500" rx="28" fill="#f4efe6"/>
+    <rect x="620" y="150" width="220" height="235" rx="20" fill="#f4efe6"/>
+    <rect x="620" y="415" width="220" height="235" rx="20" fill="#f4efe6"/>
+    <rect x="870" y="150" width="210" height="500" rx="20" fill="#7c2a24"/>
+    <text x="150" y="600" font-family="Space Grotesk, sans-serif" font-size="72" font-weight="700" fill="#0a0a0a">AP</text>
+  </svg>
+</template>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Archivo:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#eeeeee;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:inherit}
+  button{font:inherit}
+  @keyframes modalIn{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes riseUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+  @keyframes apMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .ap-foil{position:relative}
+  .ap-foil::after{content:"";position:absolute;top:0;right:0;width:66px;height:66px;pointer-events:none;background:linear-gradient(135deg,transparent 50%,rgba(124,42,36,.22) 50%,rgba(124,42,36,.06) 63%,transparent 64%);opacity:0;transform:translate(7px,-7px);transition:opacity .32s ease,transform .32s ease}
+  .ap-foil:hover::after{opacity:1;transform:none}
+  .ap-carousel:hover .ap-track{animation-play-state:paused}
+  .ap-cta:hover{color:#F4EFE6!important}
+  .ap-cta:hover *{color:#F4EFE6!important}
+  @media (prefers-reduced-motion: reduce){
+    .ap-rise{animation:none!important}
+    .ap-track{animation:none!important}
+    *{transition:none!important}
+  }
+</style>
+</helmet>
+
+<section id="1a" data-screen-label="Portfolio homepage" style="--accent:{{accent}};--accent-d:{{accentD}};--maroon:{{maroon}};--paper:#f4efe6;--r:{{radius}};font-family:'Archivo',system-ui,sans-serif;display:block;width:1360px;margin:40px auto;background:#ffffff;border-radius:30px;padding:34px 34px 40px;box-shadow:0 24px 60px -30px rgba(0,0,0,.28)">
+
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:22px">
+    <div style="display:flex;align-items:center;gap:14px">
+      <a href="index.html" aria-label="Home" style="display:block;width:48px;height:48px;border-radius:50%;overflow:hidden;flex:none;transition:transform .25s cubic-bezier(.22,1,.36,1)" style-hover="transform:scale(1.07) rotate(-4deg)"><img src="uploads/logo_icon.png" alt="Anusha Prasad" style="width:100%;height:100%;object-fit:cover;display:block"></a>
+      <div style="display:flex;flex-direction:column;gap:3px;line-height:1">
+        <span style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 20px; color: #0a0a0a; letter-spacing: -.01em">Anusha Prasad</span>
+        <span style="font-family: Archivo; font-size: 12px; letter-spacing: .2em; color: var(--accent); text-transform: uppercase"><b>UX Designer &amp; Researcher</b></span>
+      </div>
+    </div>
+    
+  </div><div style="display: grid; grid-template-columns: 1.5fr 1.5fr 1fr 1fr; grid-template-rows: min-content minmax(330px,auto) minmax(330px,auto) minmax(250px,auto); grid-template-areas: 'head head head head' 'cnn cnn iep nutri' 'cnn cnn bee about' 'creative creative contact about'; gap: 16px; border: 13px solid #0a0a0a; border-radius: 30px; padding: 16px; background-color: #6B241F">
+
+    <!-- HEAD LABEL -->
+    <div style="grid-area: head; display: flex; align-items: center; justify-content: space-between; padding: 2px 4px; color: #F4EFE6">
+      <span style="font-family: Archivo; font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: #F4EFE6">Selected Work</span>
+      <span style="font-family: Archivo; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #FFFFFF">04 case studies</span>
+    </div>
+
+    <!-- HERO: RETHINKING CNN -->
+    <button onClick="{{ open2 }}" class="ap-foil ap-rise" style="grid-area:cnn;text-align:left;border:1px solid #e6ded0;background:var(--paper);border-radius:var(--r);padding:0;display:flex;flex-direction:column;cursor:pointer;color:#0a0a0a;overflow:hidden;animation:riseUp .55s cubic-bezier(.22,1,.36,1) both;transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s,box-shadow .3s" style-hover="transform:translateY(-4px);border-color:var(--accent);box-shadow:0 18px 40px -24px rgba(60,20,16,.55)">
+      <div style="position:relative;width:100%;height:48%;overflow:hidden;border-bottom:1px solid #e6ded0">
+        <img src="uploads/sm_CNN2.webp" alt="Rethinking CNN preview" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+        <div style="position: absolute; inset: 0; mix-blend-mode: multiply; pointer-events: none; background-color: #A8434E1F"></div>
+        <span style="position: absolute; top: 16px; left: 18px; font-family: Archivo; font-size: 11px; letter-spacing: .16em; color: #fff; backdrop-filter: blur(3px); padding: 5px 10px; border-radius: 100px; background-color: #A8434E99; font-weight: 700">01</span>
+      </div>
+      <div style="padding:20px 26px 20px;display:flex;flex-direction:column;flex:1">
+        <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:38px;letter-spacing:-.03em;line-height:1">Rethinking CNN</span>
+        <span style="font-family: 'JetBrains Mono',monospace; font-size: 14px; letter-spacing: .05em; color: #7a6f68; margin-top: 9px"><b style="color: #595959; font-family: Archivo"><span style="letter-spacing: 0.575px;">Information Architecture&nbsp;</span><span style="letter-spacing: 0.575px;">· </span>Interaction Design · Heuristic Evaluation</b><span style="letter-spacing: 0.575px;"></span></span>
+        <span style="font-family: 'JetBrains Mono',monospace; font-size: 12px; letter-spacing: .02em; color: #A8434E; margin-top: 4px"><b style="font-size: 12.5px; font-family: Inter"><span style="font-weight: normal; font-size: 14px; font-family: Archivo; line-height: 2; color: #B51728">Heuristic Evaluation · Card Sorting · Tree Testing</span></b></span>
+        <span style="font-size: 16.5px; line-height: 1.6; color: #3a332f; max-width: 46ch; margin-top: 14px; font-family: Archivo; overflow: visible; width: 664px; height: 78px">Fixing information overload in digital news. Trading density for direction with a chronological timeline and topical micro-feeds.</span>
+        <span style="margin-top:auto;padding-top:22px;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:#A8434E"><b class="ap-cta" style="font-family: Archivo; font-size: 14px; color: #B51728; display: inline-flex; align-items: center; border: 1.5px solid #B51728; border-radius: var(--r); padding: 8px 18px; transition: background .2s,color .2s" style-hover="color:#F4EFE6;background:#B51728">READ FULL CASE STUDY →</b></span>
+      </div>
+    </button>
+
+    <!-- IEP -->
+    <button onClick="{{ open1 }}" class="ap-foil ap-rise" style="grid-area:iep;text-align:left;border:1px solid #e6ded0;background:var(--paper);border-radius:var(--r);padding:0;display:flex;flex-direction:column;cursor:pointer;color:#0a0a0a;overflow:hidden;animation:riseUp .55s cubic-bezier(.22,1,.36,1) both;animation-delay:.06s;transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s,box-shadow .3s" style-hover="transform:translateY(-3px);border-color:var(--accent);box-shadow:0 14px 32px -22px rgba(60,20,16,.5)">
+      <div style="position:relative;width:100%;height:160px;flex:none;overflow:hidden;border-bottom:1px solid #e6ded0;background:#efe7d8">
+        <img src="uploads/sm_IEP.webp" alt="IEP Tracker preview" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+        <div style="position:absolute;inset:0;background:rgba(74,107,138,.14);mix-blend-mode:multiply"></div>
+      </div>
+      <div style="padding:16px 22px 18px;display:flex;flex-direction:column;flex:1">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;color:#4A6B8A"><b style="font-family: Archivo">02</b></span>
+        <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;margin-top:4px;line-height:1.1">IEP Tracker</span>
+        <span style="font-family: Archivo; font-size: 13px; letter-spacing: .05em; color: #595959; margin-top: 8px; font-weight: 600">Figma Make&nbsp;<span style="letter-spacing: 0.42px;">·</span>&nbsp;AI Design</span>
+        <span style="font-family: Archivo; font-size: 12px; letter-spacing: .01em; color: #32587C; margin-top: 6px; line-height: 1.4; font-weight: 400">Stakeholder Interviews · Synthetic Persona Testing · Heuristic Review</span>
+        <span style="margin-top: auto; padding-top: 10px; font-family: Inter; font-size: 11.5px; color: #4A6B8A"><b class="ap-cta" style="font-family: Archivo; color: #32587C; display: inline-flex; align-items: center; border: 1.5px solid #32587C; border-radius: var(--r); padding: 6px 14px; transition: background .2s,color .2s" style-hover="color:#F4EFE6;background:#32587C">CASE STUDY →</b></span>
+      </div>
+    </button>
+
+    <!-- NUTRILEARN -->
+    <button onClick="{{ open0 }}" class="ap-foil ap-rise" style="grid-area:nutri;text-align:left;border:1px solid #e6ded0;background:var(--paper);border-radius:var(--r);padding:0;display:flex;flex-direction:column;cursor:pointer;color:#0a0a0a;overflow:hidden;animation:riseUp .55s cubic-bezier(.22,1,.36,1) both;animation-delay:.12s;transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s,box-shadow .3s" style-hover="transform:translateY(-3px);border-color:var(--accent);box-shadow:0 14px 32px -22px rgba(60,20,16,.5)">
+      <div style="position:relative;width:100%;height:160px;flex:none;overflow:hidden;border-bottom:1px solid #e6ded0;background:#efe7d8">
+        <img src="uploads/sm_NutriLearn.webp" alt="NutriLearn preview" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+        <div style="position:absolute;inset:0;background:rgba(83,109,82,.14);mix-blend-mode:multiply"></div>
+      </div>
+      <div style="padding:16px 22px 18px;display:flex;flex-direction:column;flex:1">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;color:#536D52"><b style="font-family: Archivo">03</b></span>
+        <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;margin-top:4px;line-height:1.1">NutriLearn</span>
+        <span style="font-family: Archivo; font-size: 13px; letter-spacing: .05em; color: #595959; margin-top: 8px; font-weight: 600">Instructional Design · eLearning UX</span>
+        <span style="font-family: Archivo; font-size: 12px; letter-spacing: .01em; color: #385F36; margin-top: 6px; line-height: 1.4; font-weight: 400">Bloom's Taxonomy · Pre/Post Testing · Interactive Prototyping</span>
+        <span style="margin-top: auto; padding-top: 8px; font-family: Inter; font-size: 11.5px; color: #536D52"><b class="ap-cta" style="font-family: Archivo; color: #385F36; display: inline-flex; align-items: center; border: 1.5px solid #385F36; border-radius: var(--r); padding: 6px 14px; transition: background .2s,color .2s" style-hover="color:#F4EFE6;background:#385F36">CASE STUDY →</b></span>
+      </div>
+    </button>
+
+    <!-- BEEFRIENDLY -->
+    <button onClick="{{ open3 }}" class="ap-foil ap-rise" style="grid-area:bee;text-align:left;border:1px solid #e6ded0;background:var(--paper);border-radius:var(--r);padding:0;display:flex;flex-direction:column;cursor:pointer;color:#0a0a0a;overflow:hidden;animation:riseUp .55s cubic-bezier(.22,1,.36,1) both;animation-delay:.18s;transition:transform .3s cubic-bezier(.22,1,.36,1),border-color .3s,box-shadow .3s" style-hover="transform:translateY(-3px);border-color:var(--accent);box-shadow:0 14px 32px -22px rgba(60,20,16,.5)">
+      <div style="position:relative;width:100%;height:160px;flex:none;overflow:hidden;border-bottom:1px solid #e6ded0">
+        <img src="uploads/sm_Bee.webp" alt="BeeFriendly app preview" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+        <div style="position: absolute; inset: 0; background: rgba(122,95,25,.14); mix-blend-mode: multiply; pointer-events: none"></div>
+      </div>
+      <div style="padding: 16px 22px 18px; display: flex; flex-direction: column; flex: 1; background-color: #F4EFE6">
+        <span style="font-family: Archivo; font-size: 11px; letter-spacing: .12em; color: #7A5F19"><b>04</b></span>
+        <span style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;margin-top:4px;line-height:1.1">BeeFriendly</span>
+        <span style="font-family: Archivo; font-size: 13px; letter-spacing: .05em; color: #595959; margin-top: 8px; font-weight: 600">Mobile App · Gamified UX</span>
+        <span style="font-family: Archivo; font-size: 12px; letter-spacing: .01em; color: #7A5F19; margin-top: 6px; line-height: 1.4; font-weight: 400">Gamified Onboarding · Botanical Card Database · Prototyping</span>
+        <span style="margin-top: auto; padding-top: 10px; font-family: Inter; font-size: 11.5px; color: #7A5F19"><b class="ap-cta" style="font-family: Archivo; color: #7A5F19; display: inline-flex; align-items: center; border: 1.5px solid #7A5F19; border-radius: var(--r); padding: 6px 14px; transition: background .2s,color .2s" style-hover="color:#F4EFE6;background:#7A5F19">CASE STUDY →</b></span>
+      </div>
+    </button>
+
+    <!-- ABOUT -->
+    <div style="grid-area:about;display:flex;flex-direction:column;gap:16px"><div class="ap-rise" style="flex:1; background-color: var(--maroon); background-image: url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E&quot;); background-blend-mode: soft-light; border-radius: var(--r); padding: 20px 24px; display: flex; flex-direction: column; color: #fff; position: relative; overflow: hidden; animation: riseUp .55s cubic-bezier(.22,1,.36,1) both; animation-delay: .24s; align-self: auto">
+      
+      <span style="font-family: Archivo; font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: #F4EFE6">About</span>
+      <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 24px; line-height: 1.02; letter-spacing: -.02em; margin-top: 8px; color: #F4EFE6">Hi, I'm Anusha</div>
+      
+      <p style="font-size: 14.5px; line-height: 1.45; color: #F4EFE6; margin: 8px 0 0; max-width: 34ch; font-family: Archivo"><b style="color: #F4EFE6">UX Designer &amp; Researcher<br></b>MS HCI, DePaul U<br><br>I like to build interfaces that feel like a clear, respectful conversation between the user and the device.<br><br>Outside Figma and Claude, I like to walk, people watch, spot birds, watch mystery thrillers, sketch and crochet.&nbsp;<br></p><a href="about.html" class="ap-cta" style="margin-top: auto; padding-top: 10px; display: inline-flex; align-items: center; gap: 7px; text-decoration: none; font-family: Archivo; font-size: 12.5px; letter-spacing: .04em; color: #F4EFE6; align-self: flex-start; border: 1.5px solid rgba(255,255,255,.8); border-radius: var(--r); padding: 7px 16px; transition: gap .25s,background .2s,color .2s,border-color .2s; background-color: #722B26; border-color: #F4EFE6CC; height: 39px" style-hover="gap:11px;color:#F4EFE6;background:#6B241E;border-color:#F4EFE6"><b style="font-family: Archivo; font-size: 14px; color: #F4EFE6">MORE HERE</b><span><b style="font-size: 14px">→</b></span></a>
+      </div>
+      <a href="https://drive.google.com/file/d/1pCGSOcK_WixaAsxsnxSUG0tcQRmeFyM7/view?usp=sharing" target="_blank" rel="noopener" class="ap-rise" style="flex: none; border-radius: var(--r); padding: 16px 22px; display: flex; flex-direction: column; text-decoration: none; color: #F4EFE6; position: relative; overflow: hidden; animation: riseUp .55s cubic-bezier(.22,1,.36,1) both; animation-delay: .42s; transition: transform .3s cubic-bezier(.22,1,.36,1); background-color: #F4EFE6" style-hover="transform:translateY(-3px)">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <span style="font-family: Archivo; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: #6B241E">RESUME</span>
+          <span style="font-size: 18px; opacity: .7; color: #6B241E">↗</span>
+        </div>
+        <div style="margin-top:10px;display:flex;align-items:flex-end;justify-content:space-between;gap:14px">
+          <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -.02em; line-height: 1.05; color: #6B241E">Download</div>
+          <span style="font-family: Archivo; font-size: 12px; letter-spacing: .05em; color: #6B241E">PDF</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- CREATIVE LAB (merged) -->
+    <div class="ap-rise" style="grid-area:creative;background-color:var(--maroon);background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E&quot;);background-blend-mode:soft-light;border-radius:var(--r);padding:20px 24px;display:flex;flex-direction:column;color:#fff;position:relative;overflow:hidden;animation:riseUp .55s cubic-bezier(.22,1,.36,1) both;animation-delay:.30s">
+      
+      <div style="display:flex;align-items:center;justify-content:space-between">
+        <span style="font-family: Archivo; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #F4EFE6">Creative Lab</span>
+      </div>
+      <div style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 25px; line-height: 1.15; letter-spacing: -.02em; margin-top: 8px; color: #F4EFE6">Take the Flower Quiz | View my sketches &amp; photo archive</div>
+
+      <!-- CAROUSEL -->
+      <div class="ap-carousel" style="margin-top:12px;flex:none;height:88px;overflow:hidden;border-radius:10px">
+        <div class="ap-track" style="display: flex; gap: 10px; width: max-content; animation: apMarquee 34s linear infinite; position: relative">
+          <div style="position:relative;width:132px;height:88px;border-radius:9px;overflow:hidden;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)"><img src="uploads/sm_IMG_1403.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:rgba(124,42,36,.20);mix-blend-mode:multiply"></div></div>
+          <div style="position:relative;width:132px;height:88px;border-radius:9px;overflow:hidden;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)"><img src="uploads/sm_IMG_7828.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:rgba(124,42,36,.20);mix-blend-mode:multiply"></div></div>
+          <div style="position:relative;width:132px;height:88px;border-radius:9px;overflow:hidden;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)"><img src="uploads/sm_IMG_7869.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:rgba(124,42,36,.20);mix-blend-mode:multiply"></div></div>
+          <div style="position:relative;width:132px;height:88px;border-radius:9px;overflow:hidden;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)"><img src="uploads/sm_IMG_8026.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:rgba(124,42,36,.20);mix-blend-mode:multiply"></div></div>
+          <div style="position:relative;width:132px;height:88px;border-radius:9px;overflow:hidden;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)"><img src="uploads/sm_IMG_8479.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:rgba(124,42,36,.20);mix-blend-mode:multiply"></div></div>
+          <div style="position:relative;width:132px;height:88px;border-radius:9px;overflow:hidden;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)" aria-hidden="true"><img src="uploads/sm_IMG_1403.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:rgba(124,42,36,.20);mix-blend-mode:multiply"></div></div>
+          <div style="position:relative;width:132px;height:88px;border-radius:9px;overflow:hidden;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)" aria-hidden="true"><img src="uploads/sm_IMG_7828.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:rgba(124,42,36,.20);mix-blend-mode:multiply"></div></div>
+          <div style="position:relative;width:132px;height:88px;border-radius:9px;overflow:hidden;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)" aria-hidden="true"><img src="uploads/sm_IMG_7869.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:rgba(124,42,36,.20);mix-blend-mode:multiply"></div></div>
+          <div style="position:relative;width:132px;height:88px;border-radius:9px;overflow:hidden;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)" aria-hidden="true"><img src="uploads/sm_IMG_8026.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:rgba(124,42,36,.20);mix-blend-mode:multiply"></div></div>
+          <div style="position:relative;width:132px;height:88px;border-radius:9px;overflow:hidden;flex:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)" aria-hidden="true"><img src="uploads/sm_IMG_8479.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;inset:0;background:rgba(124,42,36,.20);mix-blend-mode:multiply"></div></div>
+        </div>
+      </div><div style="margin-top:auto;padding-top:12px;display:flex;gap:22px;align-items:center">
+        <a href="https://anusha-flower-quiz.netlify.app/" target="_blank" rel="noopener" class="ap-cta" style="display: inline-flex; align-items: center; gap: 7px; text-decoration: none; font-family: Archivo; font-size: 13px; letter-spacing: .04em; font-weight: 700; color: #fff; background: transparent; border: 1px solid rgba(255,255,255,.5); border-radius: var(--r); padding: 8px 16px; transition: background .25s,color .25s; border-color: #F4EFE6; border-width: 1.5px" style-hover="color:#F4EFE6;background:#6B241E"><span style="color: #F4EFE6">THE FLOWER QUIZ ↗</span></a>
+        <a href="creative-lab.html" class="ap-cta" style="display: inline-flex; align-items: center; gap: 7px; text-decoration: none; font-family: Archivo; font-size: 13px; letter-spacing: .04em; font-weight: 700; color: #F4EFE6; background: transparent; border: 1px solid rgba(255,255,255,.5); border-radius: var(--r); padding: 8px 16px; transition: background .25s,color .25s; border-width: 1.5px; border-color: #F4EFE6; height: 39px" style-hover="color:#F4EFE6;background:#6B241E">FULL ARCHIVE →</a>
+      </div>
+
+      
+    </div>
+
+    <!-- CONTACT -->
+    <div class="ap-rise" style="grid-area:contact;background-color:var(--maroon);background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E&quot;);background-blend-mode:soft-light;border-radius:var(--r);padding:20px 24px;display:flex;flex-direction:column;color:#fff;overflow:hidden;animation:riseUp .55s cubic-bezier(.22,1,.36,1) both;animation-delay:.36s">
+      <span style="font-family: Archivo; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #F4EFE6">Contact</span>
+      <div style="margin-top:10px;display:flex;flex-direction:column">
+        <button type="button" onClick="{{ copyEmail }}" aria-label="Copy email address" style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,.18);color:#fff;padding:11px 0;font-size:14.5px;font-family:inherit;cursor:pointer;transition:padding .25s ease" style-hover="padding-left:6px"><span style="color: #F4EFE6">aprasad8@depaul.edu</span><span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;opacity:.6;color:#F4EFE6;flex:none;transition:opacity .2s" style-hover="opacity:1"><sc-if value="{{ notCopied }}" hint-placeholder-val="{{ true }}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg></sc-if><sc-if value="{{ copied }}" hint-placeholder-val="{{ false }}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></sc-if></span></button>
+        <a href="https://www.linkedin.com/in/anushaprasad20/" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:#fff;padding:11px 0;font-size:14.5px;transition:padding .25s ease" style-hover="padding-left:6px"><span style="color: #F4EFE6">LinkedIn</span><span style="opacity: .6; color: #F4EFE6">↗</span></a>
+      </div>
+      <span style="margin-top: auto; padding-top: 16px; font-family: Archivo; font-size: 14px; letter-spacing: .08em; color: #F4EFE6; font-weight: 700">Chicago, IL</span>
+    </div>
+
+    <!-- RESUME -->
+    
+
+  </div>
+
+  
+</section>
+
+<sc-if value="{{ isOpen }}" hint-placeholder-val="{{ false }}">
+  <div onClick="{{ close }}" style="--accent:{{accent}};--accent-d:{{accentD}};position:fixed;inset:0;z-index:9999;background:rgba(14,11,11,.5);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;justify-content:flex-end;animation:fadeIn .22s ease;font-family:'Archivo',system-ui,sans-serif">
+    <div onClick="{{ stop }}" style="position:relative;width:min(640px,100%);height:100%;background:#fff;display:flex;flex-direction:column;box-shadow:-30px 0 80px -30px rgba(0,0,0,.5);opacity:{{drawerOpacity}};transition:opacity .32s ease;will-change:opacity">
+
+      <div style="flex: none; color: #fff; padding: 40px 48px 34px; position: relative; background-color: {{ active.headerBg }}">
+        <button onClick="{{ close }}" aria-label="Close" style="position: absolute; top: 26px; right: 26px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.28); background: transparent; cursor: pointer; font-size: 20px; line-height: 1; color: {{ accentT }}; display: flex; align-items: center; justify-content: center; transition: background .2s,color .2s; border-color: {{ active.accent }}" style-hover="background:#fff;color:#0a0a0a">×</button>
+        <div style="font-family: Archivo; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #000000">{{ active.tag }}</div>
+        <h2 style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 40px; letter-spacing: -.03em; margin: 14px 0 0; line-height: 1.02; color: #000000">{{ active.name }}</h2>
+      </div>
+
+      <div style="flex: 1; overflow-y: auto; padding: 38px 48px 40px">
+        <div style="width: 72px; height: 4px; border-radius: 100px; background-color: #6B241F"></div>
+
+        <div style="margin-top:30px">
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: {{ accentT }}">Chapter 01 <span style="color:var(--accent)">//</span> The hook</div>
+          <p style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-style:italic;font-size:26px;line-height:1.3;color:#0a0a0a;margin:14px 0 0">“{{ active.hook }}”</p>
+        </div>
+
+        <div style="height:1px;background:#ededed;margin:30px 0"></div>
+
+        <div>
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: {{ accentT }}">Chapter 02 <span style="color:var(--accent)">//</span> The friction &amp; challenge</div>
+          <p style="font-size:16.5px;line-height:1.64;color:#333;margin:12px 0 0">{{ active.challenge }}</p>
+        </div>
+
+        <div style="height:1px;background:#ededed;margin:30px 0"></div>
+
+        <div>
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: {{ accentT }}">Chapter 03 <span style="color:var(--accent)">//</span> My design &amp; research approach</div>
+          <p style="font-size:16.5px;line-height:1.64;color:#333;margin:12px 0 0">{{ active.approach }}</p>
+        </div>
+
+        <div style="height:1px;background:#ededed;margin:30px 0"></div>
+
+        <div>
+          <div style="font-family: Archivo; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; color: {{ accentT }}">Chapter 04 <span style="color:var(--accent)">//</span> The impact</div>
+          <p style="font-size:16.5px;line-height:1.64;color:#333;margin:12px 0 0">{{ active.impact }}</p>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:32px">
+          <sc-for list="{{ active.chips }}" as="chip" hint-placeholder-count="3">
+            <span style="font-family: Archivo; font-size: 16px; letter-spacing: .03em; color: {{ accentT }}; border: 1px solid var(--accent); border-radius: 100px; padding: 7px 14px">{{ chip }}</span>
+          </sc-for>
+        </div>
+      </div>
+
+      <div style="flex:none;border-top:1px solid #ececec;padding:18px 48px;display:flex;justify-content:flex-end;background:#fafafa">
+        <a href="{{ active.url }}" style="display: inline-flex; align-items: center; gap: 10px; color: #ffffff; text-decoration: none; font-family: Archivo; font-size: 16px; letter-spacing: .04em; padding: 14px 22px; border-radius: 100px; transition: background .25s,gap .25s; background-color: #6B241F" style-hover="background:var(--accent-d);gap:16px">View the full case study <span style="font-size:15px">→</span></a>
+      </div>
+    </div>
+  </div>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:1000},&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#7c2a24&quot;,&quot;options&quot;:[&quot;#7c2a24&quot;,&quot;#6e2a1f&quot;,&quot;#8a3a30&quot;,&quot;#5c2320&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Theme&quot;},&quot;radius&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:18,&quot;min&quot;:8,&quot;max&quot;:28,&quot;step&quot;:2,&quot;unit&quot;:&quot;px&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Theme&quot;}}">
+class Component extends DCLogic {
+  state = { open: null, entered: false, copied: false };
+
+  copyEmail() {
+    const email = 'aprasad8@depaul.edu';
+    const done = () => {
+      this.setState({ copied: true });
+      clearTimeout(this._copyT);
+      this._copyT = setTimeout(() => this.setState({ copied: false }), 1800);
+    };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(done, done);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = email; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta); done();
+      }
+    } catch (e) { done(); }
+  }
+
+  openAt(i) {
+    this.setState({ open: i, entered: false });
+    setTimeout(() => this.setState({ entered: true }), 30);
+  }
+
+  componentDidMount() {
+    this._key = (e) => { if (e.key === 'Escape') this.setState({ open: null, entered: false }); };
+    window.addEventListener('keydown', this._key);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('keydown', this._key);
+    clearTimeout(this._copyT);
+  }
+
+  shade(hex, f) {
+    try {
+      const h = hex.replace('#', '');
+      const n = parseInt(h.length === 3 ? h.split('').map(c => c + c).join('') : h, 16);
+      let r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+      r = Math.round(r * f); g = Math.round(g * f); b = Math.round(b * f);
+      return '#' + [r, g, b].map(v => v.toString(16).padStart(2, '0')).join('');
+    } catch (e) { return hex; }
+  }
+
+  renderVals() {
+    const accent = this.props.accent || '#7c2a24';
+    const radius = (this.props.radius ?? 18) + 'px';
+    const projects = [
+      {
+        num: '01', name: 'NutriLearn', tag: 'Instructional Design · Learning UX',
+        hook: 'Teaching people to look past the marketing on the front of the box.',
+        challenge: 'Front-of-package claims are engineered to distract. Shoppers trust a bold "high in fiber" banner without ever flipping to the Nutrition Facts. The task: teach real label literacy in minutes, without lecturing.',
+        approach: 'I deconstructed misleading packaging architecture into four interactive exercises — an Anatomy drag-and-drop, a %DV walkthrough, a Claims-sorting task, and an open-ended Product Critique — each moving the learner from simple recognition toward independent judgment.',
+        impact: 'An honest pre/post evaluation told the real story: strong gains on recognition, but a clear ceiling effect on critique. Awareness is teachable fast; genuine skepticism takes longer — and I documented that limitation rather than hiding it.',
+        chips: ['4 interactive exercises', 'Pre / post evaluation', 'Ceiling effect, documented'],
+        url: 'nutrilearn-case-study.html',
+        accent: '#536D52', dark: '#3F543E', headerBg: '#536D521F'
+      },
+      {
+        num: '02', name: 'IEP Tracker', tag: 'AI Product · Trust & Safety UX',
+        hook: 'Automating administrative drudgery so teachers can get back to teaching.',
+        challenge: 'Special-education teachers lose hours to IEP documentation. Automating it invites the opposite failure — teachers rubber-stamping AI output they never really trusted or read.',
+        approach: 'I synthesized stakeholder research into one governing insight — the Compliance Paradox — then stress-tested trust with synthetic teacher, parent, and admin personas. Three safeguards followed: "Show Your Work" citations, an insufficient-data empty state, and a Draft-vs-Official friction gate.',
+        impact: 'The safeguards reframed the product from "auto-writer" to "assisted draft." Teachers stayed the author of record — exactly what a legally binding document requires.',
+        chips: ['3 AI-specific risks surfaced', '3 trust safeguards shipped', '4 stakeholder perspectives tested'],
+        url: 'iep-tracker-case-study.html',
+        accent: '#3EA2FF', dark: '#1668B3', textAccent: '#1668B3', headerBg: '#3EA2FF1F'
+      },
+      {
+        num: '03', name: 'Rethinking CNN', tag: 'Interaction Design · Heuristic Evaluation',
+        hook: 'Fixing information overload in digital news environments.',
+        challenge: 'The CNN homepage overwhelms. Competing headlines, autoplay, and visual clutter create fatigue before a reader ever finds a single story worth their time.',
+        approach: 'I ran heuristic walkthroughs to map the sources of cognitive load, then introduced two structural fixes: a Chronological Timeline for following a developing story, and Topical Micro-Feeds that let readers track one thread without the noise.',
+        impact: 'The redesign traded density for direction — fewer choices per screen and a clearer path through a story as it unfolds over time.',
+        chips: ['Heuristic evaluation', 'Chronological timeline', 'Topical micro-feeds']
+        , accent: '#A8434E', dark: '#7A2E37', headerBg: '#A8434E1F', url: 'rethinking-cnn-case-study.html'
+      },
+      {
+        num: '04', name: 'BeeFriendly', tag: 'Mobile App · Gamified UX',
+        hook: 'Connecting local communities to urban ecological preservation.',
+        challenge: 'Urban ecology is easy to care about and hard to act on. The design question: how do you turn a good intention into a repeatable neighborhood habit?',
+        approach: 'I designed a gamified onboarding flow, a botanical database of plant cards, and a neighborhood map layered with ecological indicators — making preservation visible, local, and a little bit playful.',
+        impact: 'Engagement became the mechanic: every plant logged and pollinator spotted feeds a shared map of the community\u2019s collective impact.',
+        chips: ['Gamified onboarding', 'Botanical card database', 'Neighborhood map']
+        , accent: '#D9A441', dark: '#8A6200', textAccent: '#8A6200', headerBg: '#D9A4411F', url: 'beefriendly-case-study.html'
+      }
+    ];
+    const open = this.state.open;
+    const activeProject = open == null ? null : projects[open];
+    return {
+      accent: activeProject ? activeProject.accent : accent,
+      accentD: activeProject ? activeProject.dark : this.shade(accent, 0.74),
+      accentT: activeProject ? (activeProject.textAccent || activeProject.accent) : accent,
+      maroon: this.shade(accent, 0.86),
+      radius,
+      isOpen: open != null,
+      active: activeProject,
+      drawerOpacity: this.state.entered ? '1' : '0',
+      open0: () => this.openAt(0),
+      open1: () => this.openAt(1),
+      open2: () => this.openAt(2),
+      open3: () => this.openAt(3),
+      close: () => this.setState({ open: null, entered: false }),
+      stop: (e) => e.stopPropagation(),
+      copied: this.state.copied,
+      notCopied: !this.state.copied,
+      copyEmail: () => this.copyEmail()
+    };
+  }
+}
+</script>
+</body>
+</html>
