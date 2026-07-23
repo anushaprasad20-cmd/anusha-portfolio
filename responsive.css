@@ -24,6 +24,37 @@ img, video { max-width: 100%; height: auto; }
    the <=1023px rules further below add the single-column stack on top of this. */
 .ap-shell { width: 100% !important; max-width: 1360px !important; }
 
+/* ---------- Shared pill/arrow button style ----------
+   One consistent size for every outline "Case study →" / "More here →" /
+   "Full Archive →" / "The Flower Quiz →" style button, wherever it appears.
+   Colors, borders and backgrounds stay per-instance (theme color); this only
+   locks down the shape: height, padding, radius, type size, and label/arrow
+   gap, and forces the label+arrow to sit centered as one unit. Uses
+   !important because these attach alongside pre-existing inline styles. */
+.site-pill-btn {
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  height: 44px !important;
+  padding: 0 20px !important;
+  font-family: 'Archivo', system-ui, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  border-radius: var(--r, 100px) !important;
+  white-space: nowrap !important;
+}
+.site-pill-arrow {
+  display: inline-flex !important;
+  align-items: center !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  color: inherit !important;
+}
+
 /* ---------- Touch-device equivalents for hover-only affordances ---------- */
 @media (hover: none) {
   .ap-foil::after,
@@ -55,6 +86,11 @@ img, video { max-width: 100%; height: auto; }
 
   /* Contact-row buttons (copy email / LinkedIn): taller tap target */
   .rz-row-btn { padding-top: 13px !important; padding-bottom: 13px !important; }
+
+  /* Rows of two pill buttons side by side (e.g. Flower Quiz + Full Archive)
+     can overflow a single narrow mobile column now that buttons are a fixed,
+     consistent width — let them wrap instead of clipping. */
+  .ap-pill-row { flex-wrap: wrap !important; gap: 12px !important; }
 
   /* Creative Lab photo grid: 6 columns -> 2 columns */
   .cl-photo-grid { grid-template-columns: repeat(2, 1fr) !important; grid-auto-rows: 160px !important; }
@@ -102,6 +138,32 @@ img, video { max-width: 100%; height: auto; }
     border-width: 8px !important;
     padding: 10px !important;
     gap: 12px !important;
+  }
+}
+
+/* ============================================================
+   BELOW TABLET (<768px) — About page decorative illustration
+   ============================================================ */
+@media (max-width: 767px) {
+  /* Small accent illustration pinned beside the first "Why UX" paragraph
+     via a negative right offset — floats over body text once the column
+     narrows. Purely decorative (aria-hidden, alt=""), so simplest fix is
+     to drop it on mobile rather than compete with the daffodil below. */
+  .about-fan-deco { display: none !important; }
+
+  /* Daffodil illustration is positioned via a hard-coded top:1737px that
+     assumes the desktop content height — at mobile that lands mid-
+     paragraph in the "Why UX" list. Pull it out of that flow and pin it
+     as a small, quiet corner decoration instead — desktop is untouched. */
+  .about-daffodil-deco {
+    position: fixed !important;
+    left: 16px !important;
+    top: auto !important;
+    bottom: 16px !important;
+    width: 56px !important;
+    opacity: .85 !important;
+    z-index: 1 !important;
+    transform: rotate(-4deg) !important;
   }
 }
 
