@@ -153,17 +153,23 @@ img, video { max-width: 100%; height: auto; }
 
   /* Daffodil illustration is positioned via a hard-coded top:1737px that
      assumes the desktop content height — at mobile that lands mid-
-     paragraph in the "Why UX" list. Pull it out of that flow and pin it
-     as a small, quiet corner decoration instead — desktop is untouched. */
-  .about-daffodil-deco {
-    position: fixed !important;
+     paragraph in the "Why UX" list. Swap to a second copy that lives
+     inside the footer block and is anchored to ITS top edge, so it
+     scrolls normally with the page and always sits right on the
+     footer boundary rather than floating over arbitrary content. */
+  .about-daffodil-desktop { display: none !important; }
+  .about-footer-transition { position: relative !important; }
+  .about-daffodil-mobile {
+    display: block !important;
+    position: absolute !important;
     left: 16px !important;
-    top: auto !important;
-    bottom: 16px !important;
+    top: -28px !important;
     width: 56px !important;
+    height: auto !important;
     opacity: .85 !important;
-    z-index: 1 !important;
+    z-index: 2 !important;
     transform: rotate(-4deg) !important;
+    pointer-events: none !important;
   }
 }
 
